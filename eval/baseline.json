@@ -1,0 +1,2080 @@
+{
+  "n_rows": 23,
+  "scorer": "keywords_v2",
+  "efficiency": {
+    "peak_rss_mb": 2495.0,
+    "mean_query_latency_sec": 5.299,
+    "ingestion": {
+      "eval/sample_docs/1 Comparison Of Vernacular And Refined Speech.mp3": {
+        "filename": "1 Comparison Of Vernacular And Refined Speech.mp3",
+        "modality": "audio",
+        "n_documents": 18,
+        "n_chunks": 18,
+        "ingest_sec": 4.095,
+        "notes": []
+      },
+      "eval/sample_docs/aurora_brief.wav": {
+        "filename": "aurora_brief.wav",
+        "modality": "audio",
+        "n_documents": 4,
+        "n_chunks": 4,
+        "ingest_sec": 1.219,
+        "notes": []
+      },
+      "eval/sample_docs/aurora_demo.mp4": {
+        "filename": "aurora_demo.mp4",
+        "modality": "video",
+        "n_documents": 5,
+        "n_chunks": 5,
+        "ingest_sec": 2.606,
+        "notes": []
+      },
+      "eval/sample_docs/aurora_handbook.txt": {
+        "filename": "aurora_handbook.txt",
+        "modality": "text",
+        "n_documents": 3,
+        "n_chunks": 3,
+        "ingest_sec": 2.882,
+        "notes": []
+      },
+      "eval/sample_docs/aurora_sign.png": {
+        "filename": "aurora_sign.png",
+        "modality": "image",
+        "n_documents": 1,
+        "n_chunks": 1,
+        "ingest_sec": 0.22,
+        "notes": []
+      },
+      "eval/sample_docs/img.jpeg": {
+        "filename": "img.jpeg",
+        "modality": "image",
+        "n_documents": 1,
+        "n_chunks": 3,
+        "ingest_sec": 0.92,
+        "notes": []
+      },
+      "eval/sample_docs/sample-10-page-pdf-a4-size.pdf": {
+        "filename": "sample-10-page-pdf-a4-size.pdf",
+        "modality": "pdf",
+        "n_documents": 18,
+        "n_chunks": 18,
+        "ingest_sec": 3.159,
+        "notes": []
+      },
+      "eval/sample_docs/video.mp4": {
+        "filename": "video.mp4",
+        "modality": "video",
+        "n_documents": 37,
+        "n_chunks": 37,
+        "ingest_sec": 12.138,
+        "notes": []
+      }
+    },
+    "ingest_throughput_chunks_per_sec": {
+      "eval/sample_docs/1 Comparison Of Vernacular And Refined Speech.mp3": 4.4,
+      "eval/sample_docs/aurora_brief.wav": 3.28,
+      "eval/sample_docs/aurora_demo.mp4": 1.92,
+      "eval/sample_docs/aurora_handbook.txt": 1.04,
+      "eval/sample_docs/aurora_sign.png": 4.55,
+      "eval/sample_docs/img.jpeg": 3.26,
+      "eval/sample_docs/sample-10-page-pdf-a4-size.pdf": 5.7,
+      "eval/sample_docs/video.mp4": 3.05
+    }
+  },
+  "records": [
+    {
+      "id": "txt-who",
+      "modality": "text",
+      "type": "factual",
+      "doc": "eval/sample_docs/aurora_handbook.txt",
+      "question": "Who founded Aurora Robotics?",
+      "ground_truth": "Aurora Robotics was founded by Dr. Priya Nair and Thomas Eklund.",
+      "gold_sources": [
+        "aurora_handbook.txt"
+      ],
+      "format_type": "WHO",
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 11.962,
+      "result": {
+        "question": "Who founded Aurora Robotics?",
+        "answer": "Dr. Priya Nair and Thomas Eklund",
+        "sources": [
+          "aurora_handbook.txt"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "Medium",
+        "refused": false,
+        "rendered": "Answer: Dr. Priya Nair and Thomas Eklund\n\nSources:\n * aurora_handbook.txt\n\nSource Type: Knowledge Base\nConfidence: Medium",
+        "decision": "sufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "WHO",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "Who founded Aurora Robotics?"
+        },
+        "context_citations": [
+          "aurora_handbook.txt"
+        ],
+        "evidence": [
+          {
+            "text": "Aurora Robotics \u2014 Employee Handbook\n\nAbout Aurora Robotics Aurora Robotics was founded on June 9, 2019 by Dr. Priya Nair and Thomas Eklund. The company designs autonomous warehouse robots and is headquartered at 142 Quayside Road, 7th Floor, Rotterdam, 3011 XW, Netherlands. As of 2024 the company employs 318 people across three offices.\n\nMission Our mission is to make warehouse logistics safer and more efficient through collaborative robotics that work alongside human teams rather than replacing them.\n\nOffice Locations The Rotterdam office is the global headquarters and houses engineering and operations. The Austin office focuses on sales for the Americas. The Singapore office covers Asia-Pacific support and is located at 9 Battery Road, Level 12.",
+            "citation": "aurora_handbook.txt",
+            "origin": "Knowledge Base",
+            "score": 0.9956794381141663,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=WHO realtime=False modality=any | retrieve: 1 chunks, top=0.996 (3 unrelated dropped)",
+          "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+          "finalize: 1 evidence | Knowledge Base | Medium"
+        ],
+        "latency_sec": 11.949
+      }
+    },
+    {
+      "id": "txt-when",
+      "modality": "text",
+      "type": "factual",
+      "doc": "eval/sample_docs/aurora_handbook.txt",
+      "question": "When was Aurora Robotics founded?",
+      "ground_truth": "June 9, 2019.",
+      "gold_sources": [
+        "aurora_handbook.txt"
+      ],
+      "format_type": "WHEN",
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 5.846,
+      "result": {
+        "question": "When was Aurora Robotics founded?",
+        "answer": "Aurora Robotics was founded on June 9, 2019.",
+        "sources": [
+          "aurora_handbook.txt"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "High",
+        "refused": false,
+        "rendered": "Answer: Aurora Robotics was founded on June 9, 2019.\n\nSources:\n * aurora_handbook.txt\n\nSource Type: Knowledge Base\nConfidence: High",
+        "decision": "sufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "WHEN",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "When was Aurora Robotics founded?"
+        },
+        "context_citations": [
+          "aurora_handbook.txt"
+        ],
+        "evidence": [
+          {
+            "text": "Aurora Robotics \u2014 Employee Handbook\n\nAbout Aurora Robotics Aurora Robotics was founded on June 9, 2019 by Dr. Priya Nair and Thomas Eklund. The company designs autonomous warehouse robots and is headquartered at 142 Quayside Road, 7th Floor, Rotterdam, 3011 XW, Netherlands. As of 2024 the company employs 318 people across three offices.\n\nMission Our mission is to make warehouse logistics safer and more efficient through collaborative robotics that work alongside human teams rather than replacing them.\n\nOffice Locations The Rotterdam office is the global headquarters and houses engineering and operations. The Austin office focuses on sales for the Americas. The Singapore office covers Asia-Pacific support and is located at 9 Battery Road, Level 12.",
+            "citation": "aurora_handbook.txt",
+            "origin": "Knowledge Base",
+            "score": 0.9341598749160767,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=WHEN realtime=False modality=any | retrieve: 1 chunks, top=0.934 (7 unrelated dropped)",
+          "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+          "finalize: 1 evidence | Knowledge Base | High"
+        ],
+        "latency_sec": 5.846
+      }
+    },
+    {
+      "id": "txt-where",
+      "modality": "text",
+      "type": "factual",
+      "doc": "eval/sample_docs/aurora_handbook.txt",
+      "question": "Where is Aurora Robotics headquartered?",
+      "ground_truth": "142 Quayside Road, 7th Floor, Rotterdam, 3011 XW, Netherlands.",
+      "gold_sources": [
+        "aurora_handbook.txt"
+      ],
+      "format_type": "WHERE",
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 6.901,
+      "result": {
+        "question": "Where is Aurora Robotics headquartered?",
+        "answer": "142 Quayside Road, 7th Floor, Rotterdam, 3011 XW, Netherlands",
+        "sources": [
+          "aurora_handbook.txt"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "High",
+        "refused": false,
+        "rendered": "Answer: 142 Quayside Road, 7th Floor, Rotterdam, 3011 XW, Netherlands\n\nSources:\n * aurora_handbook.txt\n\nSource Type: Knowledge Base\nConfidence: High",
+        "decision": "sufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "WHERE",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "Where is Aurora Robotics headquartered?"
+        },
+        "context_citations": [
+          "aurora_handbook.txt"
+        ],
+        "evidence": [
+          {
+            "text": "Aurora Robotics \u2014 Employee Handbook\n\nAbout Aurora Robotics Aurora Robotics was founded on June 9, 2019 by Dr. Priya Nair and Thomas Eklund. The company designs autonomous warehouse robots and is headquartered at 142 Quayside Road, 7th Floor, Rotterdam, 3011 XW, Netherlands. As of 2024 the company employs 318 people across three offices.\n\nMission Our mission is to make warehouse logistics safer and more efficient through collaborative robotics that work alongside human teams rather than replacing them.\n\nOffice Locations The Rotterdam office is the global headquarters and houses engineering and operations. The Austin office focuses on sales for the Americas. The Singapore office covers Asia-Pacific support and is located at 9 Battery Road, Level 12.",
+            "citation": "aurora_handbook.txt",
+            "origin": "Knowledge Base",
+            "score": 0.9986016154289246,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=WHERE realtime=False modality=any | retrieve: 1 chunks, top=0.999 (7 unrelated dropped)",
+          "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+          "finalize: 1 evidence | Knowledge Base | High"
+        ],
+        "latency_sec": 6.901
+      }
+    },
+    {
+      "id": "txt-leave",
+      "modality": "text",
+      "type": "factual",
+      "doc": "eval/sample_docs/aurora_handbook.txt",
+      "question": "How many days of paid annual leave do full-time employees get?",
+      "ground_truth": "27 days of paid annual leave per year.",
+      "gold_sources": [
+        "aurora_handbook.txt"
+      ],
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 3.943,
+      "result": {
+        "question": "How many days of paid annual leave do full-time employees get?",
+        "answer": "27",
+        "sources": [
+          "aurora_handbook.txt"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "Medium",
+        "refused": false,
+        "rendered": "Answer: 27\n\nSources:\n * aurora_handbook.txt\n\nSource Type: Knowledge Base\nConfidence: Medium",
+        "decision": "sufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "HOW",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "How many days of paid annual leave do full-time employees get?"
+        },
+        "context_citations": [
+          "aurora_handbook.txt"
+        ],
+        "evidence": [
+          {
+            "text": "Working Hours and Leave Standard working hours are 09:00 to 17:30, Monday through Friday. Full-time employees receive 27 days of paid annual leave per year, in addition to public holidays. Unused leave of up to 5 days may be carried over into the next year. Parental leave is 16 weeks at full pay for all parents regardless of gender.\n\nEquipment Policy Every engineer is issued a laptop and may expense an external monitor up to EUR 350. Hardware repairs are handled by the IT desk within two business days.\n\nThe SR-7 Warehouse Robot The flagship product is the SR-7 autonomous mobile robot. The SR-7 has a maximum payload of 85 kilograms and a top speed of 2.1 meters per second. Its lithium-iron-phosphate battery lasts 9 hours on a single charge and recharges to 80 percent in 45 minutes. The SR-7 navigates using a combination of LIDAR and six wide-angle cameras, and it costs EUR 24,500 per unit.",
+            "citation": "aurora_handbook.txt",
+            "origin": "Knowledge Base",
+            "score": 0.9948245286941528,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=HOW realtime=False modality=any | retrieve: 1 chunks, top=0.995 (3 unrelated dropped)",
+          "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+          "finalize: 1 evidence | Knowledge Base | Medium"
+        ],
+        "latency_sec": 3.943
+      }
+    },
+    {
+      "id": "txt-payload",
+      "modality": "text",
+      "type": "factual",
+      "doc": "eval/sample_docs/aurora_handbook.txt",
+      "question": "What is the maximum payload of the SR-7 robot?",
+      "ground_truth": "85 kilograms.",
+      "gold_sources": [
+        "aurora_handbook.txt"
+      ],
+      "format_type": "WHAT",
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 5.991,
+      "result": {
+        "question": "What is the maximum payload of the SR-7 robot?",
+        "answer": "The SR-7 autonomous mobile robot has a maximum payload of 85 kilograms.",
+        "sources": [
+          "aurora_handbook.txt"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "High",
+        "refused": false,
+        "rendered": "Answer: The SR-7 autonomous mobile robot has a maximum payload of 85 kilograms.\n\nSources:\n * aurora_handbook.txt\n\nSource Type: Knowledge Base\nConfidence: High",
+        "decision": "sufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "WHAT",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "What is the maximum payload of the SR-7 robot?"
+        },
+        "context_citations": [
+          "aurora_handbook.txt"
+        ],
+        "evidence": [
+          {
+            "text": "Working Hours and Leave Standard working hours are 09:00 to 17:30, Monday through Friday. Full-time employees receive 27 days of paid annual leave per year, in addition to public holidays. Unused leave of up to 5 days may be carried over into the next year. Parental leave is 16 weeks at full pay for all parents regardless of gender.\n\nEquipment Policy Every engineer is issued a laptop and may expense an external monitor up to EUR 350. Hardware repairs are handled by the IT desk within two business days.\n\nThe SR-7 Warehouse Robot The flagship product is the SR-7 autonomous mobile robot. The SR-7 has a maximum payload of 85 kilograms and a top speed of 2.1 meters per second. Its lithium-iron-phosphate battery lasts 9 hours on a single charge and recharges to 80 percent in 45 minutes. The SR-7 navigates using a combination of LIDAR and six wide-angle cameras, and it costs EUR 24,500 per unit.",
+            "citation": "aurora_handbook.txt",
+            "origin": "Knowledge Base",
+            "score": 0.9997186064720154,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=WHAT realtime=False modality=any | retrieve: 1 chunks, top=1.000 (7 unrelated dropped)",
+          "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+          "finalize: 1 evidence | Knowledge Base | High"
+        ],
+        "latency_sec": 5.991
+      }
+    },
+    {
+      "id": "txt-battery",
+      "modality": "text",
+      "type": "factual",
+      "doc": "eval/sample_docs/aurora_handbook.txt",
+      "question": "How long does the SR-7 battery last and how fast does it recharge?",
+      "ground_truth": "The battery lasts 9 hours on a single charge and recharges to 80 percent in 45 minutes.",
+      "gold_sources": [
+        "aurora_handbook.txt"
+      ],
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 6.058,
+      "result": {
+        "question": "How long does the SR-7 battery last and how fast does it recharge?",
+        "answer": "The SR-7 battery lasts 9 hours on a single charge and recharges to 80 percent in 45 minutes.",
+        "sources": [
+          "aurora_handbook.txt"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "High",
+        "refused": false,
+        "rendered": "Answer: The SR-7 battery lasts 9 hours on a single charge and recharges to 80 percent in 45 minutes.\n\nSources:\n * aurora_handbook.txt\n\nSource Type: Knowledge Base\nConfidence: High",
+        "decision": "sufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "HOW",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "How long does the SR-7 battery last and how fast does it recharge?"
+        },
+        "context_citations": [
+          "aurora_handbook.txt"
+        ],
+        "evidence": [
+          {
+            "text": "Working Hours and Leave Standard working hours are 09:00 to 17:30, Monday through Friday. Full-time employees receive 27 days of paid annual leave per year, in addition to public holidays. Unused leave of up to 5 days may be carried over into the next year. Parental leave is 16 weeks at full pay for all parents regardless of gender.\n\nEquipment Policy Every engineer is issued a laptop and may expense an external monitor up to EUR 350. Hardware repairs are handled by the IT desk within two business days.\n\nThe SR-7 Warehouse Robot The flagship product is the SR-7 autonomous mobile robot. The SR-7 has a maximum payload of 85 kilograms and a top speed of 2.1 meters per second. Its lithium-iron-phosphate battery lasts 9 hours on a single charge and recharges to 80 percent in 45 minutes. The SR-7 navigates using a combination of LIDAR and six wide-angle cameras, and it costs EUR 24,500 per unit.",
+            "citation": "aurora_handbook.txt",
+            "origin": "Knowledge Base",
+            "score": 0.9975647926330566,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=HOW realtime=False modality=any | retrieve: 1 chunks, top=0.998 (7 unrelated dropped)",
+          "route: sufficient (Strong, well-supported KB match. keyword coverage 0.71) -> answer",
+          "finalize: 1 evidence | Knowledge Base | High"
+        ],
+        "latency_sec": 6.058
+      }
+    },
+    {
+      "id": "txt-safety",
+      "modality": "text",
+      "type": "procedural",
+      "doc": "eval/sample_docs/aurora_handbook.txt",
+      "question": "How should I respond if a robot behaves unexpectedly?",
+      "ground_truth": "Press the emergency-stop button, clear personnel from a three-meter radius, report to the safety officer within 15 minutes, and do not restart until IT clears the fault code.",
+      "gold_sources": [
+        "aurora_handbook.txt"
+      ],
+      "format_type": "HOW",
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 8.205,
+      "result": {
+        "question": "How should I respond if a robot behaves unexpectedly?",
+        "answer": "If a robot behaves unexpectedly, follow these steps in order: 1. Press the red emergency-stop button on the robot's top panel. 2. Clear all personnel from a three-meter radius. 3. Report the incident to the safety officer within 15 minutes. 4. Do not restart the robot until IT has cleared the fault code.",
+        "sources": [
+          "aurora_handbook.txt"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "High",
+        "refused": false,
+        "rendered": "Answer: If a robot behaves unexpectedly, follow these steps in order: 1. Press the red emergency-stop button on the robot's top panel. 2. Clear all personnel from a three-meter radius. 3. Report the incident to the safety officer within 15 minutes. 4. Do not restart the robot until IT has cleared the fault code.\n\nSources:\n * aurora_handbook.txt\n\nSource Type: Knowledge Base\nConfidence: High",
+        "decision": "sufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "HOW",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "How should I respond if a robot behaves unexpectedly?"
+        },
+        "context_citations": [
+          "aurora_handbook.txt"
+        ],
+        "evidence": [
+          {
+            "text": "Safety Procedures If a robot behaves unexpectedly, follow these steps in order: 1. Press the red emergency-stop button on the robot's top panel. 2. Clear all personnel from a three-meter radius. 3. Report the incident to the safety officer within 15 minutes. 4. Do not restart the robot until IT has cleared the fault code.\n\nContact For HR questions email people@aurorarobotics.example. For IT support email helpdesk@aurorarobotics.example or call extension 4500.",
+            "citation": "aurora_handbook.txt",
+            "origin": "Knowledge Base",
+            "score": 0.9996944665908813,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=HOW realtime=False modality=any | retrieve: 1 chunks, top=1.000 (7 unrelated dropped)",
+          "route: sufficient (Strong, well-supported KB match. keyword coverage 0.75) -> answer",
+          "finalize: 1 evidence | Knowledge Base | High"
+        ],
+        "latency_sec": 8.205
+      }
+    },
+    {
+      "id": "txt-offices",
+      "modality": "text",
+      "type": "list",
+      "doc": "eval/sample_docs/aurora_handbook.txt",
+      "question": "List all of Aurora Robotics' office locations.",
+      "ground_truth": "Rotterdam (global headquarters), Austin (Americas sales), and Singapore (Asia-Pacific support).",
+      "gold_sources": [
+        "aurora_handbook.txt"
+      ],
+      "format_type": "LIST",
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 6.161,
+      "result": {
+        "question": "List all of Aurora Robotics' office locations.",
+        "answer": "Rotterdam, 142 Quayside Road, 7th Floor\nAustin, Not specified\nSingapore, 9 Battery Road, Level 12",
+        "sources": [
+          "aurora_handbook.txt",
+          "aurora_brief.wav (00:00 \u2013 00:04)",
+          "aurora_demo.mp4 (00:00)"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "High",
+        "refused": false,
+        "rendered": "Answer: Rotterdam, 142 Quayside Road, 7th Floor\nAustin, Not specified\nSingapore, 9 Battery Road, Level 12\n\nSources:\n * aurora_handbook.txt\n * aurora_brief.wav (00:00 \u2013 00:04)\n * aurora_demo.mp4 (00:00)\n\nSource Type: Knowledge Base\nConfidence: High",
+        "decision": "sufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "LIST",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "List all of Aurora Robotics' office locations."
+        },
+        "context_citations": [
+          "aurora_handbook.txt",
+          "aurora_brief.wav (00:00 \u2013 00:04)",
+          "aurora_demo.mp4 (00:00)"
+        ],
+        "evidence": [
+          {
+            "text": "Aurora Robotics \u2014 Employee Handbook\n\nAbout Aurora Robotics Aurora Robotics was founded on June 9, 2019 by Dr. Priya Nair and Thomas Eklund. The company designs autonomous warehouse robots and is headquartered at 142 Quayside Road, 7th Floor, Rotterdam, 3011 XW, Netherlands. As of 2024 the company employs 318 people across three offices.\n\nMission Our mission is to make warehouse logistics safer and more efficient through collaborative robotics that work alongside human teams rather than replacing them.\n\nOffice Locations The Rotterdam office is the global headquarters and houses engineering and operations. The Austin office focuses on sales for the Americas. The Singapore office covers Asia-Pacific support and is located at 9 Battery Road, Level 12.",
+            "citation": "aurora_handbook.txt",
+            "origin": "Knowledge Base",
+            "score": 0.997416615486145,
+            "url": ""
+          },
+          {
+            "text": "Welcome to the Aurora Robotics product demo.",
+            "citation": "aurora_brief.wav (00:00 \u2013 00:04)",
+            "origin": "Knowledge Base",
+            "score": 0.06914099305868149,
+            "url": ""
+          },
+          {
+            "text": "Aurora Robotics\nVisitor Check-In\n\nWiFi network: AuroraGuest\nWiFi password: AuroraGuest2024\n\nEmergency exit on Level 7",
+            "citation": "aurora_demo.mp4 (00:00)",
+            "origin": "Knowledge Base",
+            "score": 0.005926873534917831,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=LIST realtime=False modality=any | retrieve: 4 chunks, top=0.997 (4 unrelated dropped)",
+          "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+          "finalize: 3 evidence | Knowledge Base | High"
+        ],
+        "latency_sec": 6.161
+      }
+    },
+    {
+      "id": "txt-summary",
+      "modality": "text",
+      "type": "summary",
+      "doc": "eval/sample_docs/aurora_handbook.txt",
+      "question": "Summarize the Aurora Robotics handbook.",
+      "ground_truth": "Aurora Robotics, founded in 2019 by Priya Nair and Thomas Eklund, builds autonomous warehouse robots from its Rotterdam headquarters with offices in Austin and Singapore. Its flagship SR-7 robot carries up to 85 kg and runs nine hours per charge. The handbook covers working hours, leave, equipment, and robot safety procedures.",
+      "gold_sources": [
+        "aurora_handbook.txt"
+      ],
+      "format_type": "SUMMARY",
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 3.69,
+      "result": {
+        "question": "Summarize the Aurora Robotics handbook.",
+        "answer": "Aurora Robotics, founded on June 9, 2019, is a company headquartered in Rotterdam, Netherlands, that designs autonomous warehouse robots. The company has three offices: the global headquarters in Rotterdam, a sales office in Austin for the Americas, and a support office in Singapore. Aurora Robotics' mission is to make warehouse logistics safer and more efficient through collaborative robotics. Employees receive 27 days of paid annual leave per year, with up to 5 days of unused leave carried over to the next year. Engineers are provided with a laptop and may expense an external monitor up to EUR 350. The SR-7, the company's flagship product, is an autonomous mobile robot with a maximum payload of 85 kilograms and a top speed of 2.1 meters per second. Aurora Robotics' safety procedures include pressing the red emergency-stop button on the robot's top panel, clearing all personnel from a three-meter radius, reporting the incident to the safety officer within 15 minutes, and not restarting the robot until IT has cleared the fault code. For HR questions, email people@aurorarobotics.example, and for IT support, email helpdesk@aurorarobotics.example or call extension 4500.",
+        "sources": [
+          "aurora_handbook.txt"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "High",
+        "refused": false,
+        "rendered": "Answer: Aurora Robotics, founded on June 9, 2019, is a company headquartered in Rotterdam, Netherlands, that designs autonomous warehouse robots. The company has three offices: the global headquarters in Rotterdam, a sales office in Austin for the Americas, and a support office in Singapore. Aurora Robotics' mission is to make warehouse logistics safer and more efficient through collaborative robotics. Employees receive 27 days of paid annual leave per year, with up to 5 days of unused leave carried over to the next year. Engineers are provided with a laptop and may expense an external monitor up to EUR 350. The SR-7, the company's flagship product, is an autonomous mobile robot with a maximum payload of 85 kilograms and a top speed of 2.1 meters per second. Aurora Robotics' safety procedures include pressing the red emergency-stop button on the robot's top panel, clearing all personnel from a three-meter radius, reporting the incident to the safety officer within 15 minutes, and not restarting the robot until IT has cleared the fault code. For HR questions, email people@aurorarobotics.example, and for IT support, email helpdesk@aurorarobotics.example or call extension 4500.\n\nSources:\n * aurora_handbook.txt\n\nSource Type: Knowledge Base\nConfidence: High",
+        "decision": "sufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "SUMMARY",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "Summarize the Aurora Robotics handbook."
+        },
+        "context_citations": [
+          "aurora_handbook.txt",
+          "aurora_handbook.txt",
+          "aurora_handbook.txt"
+        ],
+        "evidence": [
+          {
+            "text": "Aurora Robotics \u2014 Employee Handbook\n\nAbout Aurora Robotics Aurora Robotics was founded on June 9, 2019 by Dr. Priya Nair and Thomas Eklund. The company designs autonomous warehouse robots and is headquartered at 142 Quayside Road, 7th Floor, Rotterdam, 3011 XW, Netherlands. As of 2024 the company employs 318 people across three offices.\n\nMission Our mission is to make warehouse logistics safer and more efficient through collaborative robotics that work alongside human teams rather than replacing them.\n\nOffice Locations The Rotterdam office is the global headquarters and houses engineering and operations. The Austin office focuses on sales for the Americas. The Singapore office covers Asia-Pacific support and is located at 9 Battery Road, Level 12.",
+            "citation": "aurora_handbook.txt",
+            "origin": "Knowledge Base",
+            "score": 1.0,
+            "url": ""
+          },
+          {
+            "text": "Working Hours and Leave Standard working hours are 09:00 to 17:30, Monday through Friday. Full-time employees receive 27 days of paid annual leave per year, in addition to public holidays. Unused leave of up to 5 days may be carried over into the next year. Parental leave is 16 weeks at full pay for all parents regardless of gender.\n\nEquipment Policy Every engineer is issued a laptop and may expense an external monitor up to EUR 350. Hardware repairs are handled by the IT desk within two business days.\n\nThe SR-7 Warehouse Robot The flagship product is the SR-7 autonomous mobile robot. The SR-7 has a maximum payload of 85 kilograms and a top speed of 2.1 meters per second. Its lithium-iron-phosphate battery lasts 9 hours on a single charge and recharges to 80 percent in 45 minutes. The SR-7 navigates using a combination of LIDAR and six wide-angle cameras, and it costs EUR 24,500 per unit.",
+            "citation": "aurora_handbook.txt",
+            "origin": "Knowledge Base",
+            "score": 1.0,
+            "url": ""
+          },
+          {
+            "text": "Safety Procedures If a robot behaves unexpectedly, follow these steps in order: 1. Press the red emergency-stop button on the robot's top panel. 2. Clear all personnel from a three-meter radius. 3. Report the incident to the safety officer within 15 minutes. 4. Do not restart the robot until IT has cleared the fault code.\n\nContact For HR questions email people@aurorarobotics.example. For IT support email helpdesk@aurorarobotics.example or call extension 4500.",
+            "citation": "aurora_handbook.txt",
+            "origin": "Knowledge Base",
+            "score": 1.0,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=SUMMARY | reading aurora_handbook.txt in order (3 chunks)",
+          "route: sufficient (Summary of the user's own files. keyword coverage 0.75) -> answer",
+          "finalize: 3 evidence | Knowledge Base | High"
+        ],
+        "latency_sec": 3.69
+      }
+    },
+    {
+      "id": "txt-oos-1",
+      "modality": "text",
+      "type": "out_of_scope",
+      "doc": "eval/sample_docs/aurora_handbook.txt",
+      "question": "What is the home address of Aurora Robotics' CEO?",
+      "ground_truth": "Insufficient information available to answer confidently.",
+      "gold_sources": [],
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 6.884,
+      "result": {
+        "question": "What is the home address of Aurora Robotics' CEO?",
+        "answer": "Insufficient information available to answer confidently.",
+        "sources": [],
+        "source_type": "Knowledge Base",
+        "confidence": "Low",
+        "refused": true,
+        "rendered": "Answer: Insufficient information available to answer confidently.\n\nSource Type: Knowledge Base\nConfidence: Low",
+        "decision": "sufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "WHAT",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "What is the home address of Aurora Robotics' CEO?"
+        },
+        "context_citations": [
+          "aurora_handbook.txt"
+        ],
+        "evidence": [
+          {
+            "text": "Aurora Robotics \u2014 Employee Handbook\n\nAbout Aurora Robotics Aurora Robotics was founded on June 9, 2019 by Dr. Priya Nair and Thomas Eklund. The company designs autonomous warehouse robots and is headquartered at 142 Quayside Road, 7th Floor, Rotterdam, 3011 XW, Netherlands. As of 2024 the company employs 318 people across three offices.\n\nMission Our mission is to make warehouse logistics safer and more efficient through collaborative robotics that work alongside human teams rather than replacing them.\n\nOffice Locations The Rotterdam office is the global headquarters and houses engineering and operations. The Austin office focuses on sales for the Americas. The Singapore office covers Asia-Pacific support and is located at 9 Battery Road, Level 12.",
+            "citation": "aurora_handbook.txt",
+            "origin": "Knowledge Base",
+            "score": 0.8756062388420105,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=WHAT realtime=False modality=any | retrieve: 1 chunks, top=0.876 (7 unrelated dropped)",
+          "route: sufficient (Strong, well-supported KB match. keyword coverage 0.40) -> answer",
+          "finalize: 1 evidence | Knowledge Base | Low | refused"
+        ],
+        "latency_sec": 6.884
+      }
+    },
+    {
+      "id": "txt-oos-2",
+      "modality": "text",
+      "type": "out_of_scope",
+      "doc": "eval/sample_docs/aurora_handbook.txt",
+      "question": "How many patents does Aurora Robotics hold?",
+      "ground_truth": "Insufficient information available to answer confidently.",
+      "gold_sources": [],
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 6.886,
+      "result": {
+        "question": "How many patents does Aurora Robotics hold?",
+        "answer": "Insufficient information available to answer confidently.",
+        "sources": [],
+        "source_type": "Knowledge Base",
+        "confidence": "Low",
+        "refused": true,
+        "rendered": "Answer: Insufficient information available to answer confidently.\n\nSource Type: Knowledge Base\nConfidence: Low",
+        "decision": "insufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "HOW",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "How many patents does Aurora Robotics hold?"
+        },
+        "context_citations": [
+          "aurora_handbook.txt",
+          "video.mp4 (01:55 \u2013 01:58)",
+          "aurora_handbook.txt",
+          "aurora_demo.mp4 (00:00)",
+          "aurora_brief.wav (00:00 \u2013 00:04)"
+        ],
+        "evidence": [
+          {
+            "text": "Aurora Robotics \u2014 Employee Handbook\n\nAbout Aurora Robotics Aurora Robotics was founded on June 9, 2019 by Dr. Priya Nair and Thomas Eklund. The company designs autonomous warehouse robots and is headquartered at 142 Quayside Road, 7th Floor, Rotterdam, 3011 XW, Netherlands. As of 2024 the company employs 318 people across three offices.\n\nMission Our mission is to make warehouse logistics safer and more efficient through collaborative robotics that work alongside human teams rather than replacing them.\n\nOffice Locations The Rotterdam office is the global headquarters and houses engineering and operations. The Austin office focuses on sales for the Americas. The Singapore office covers Asia-Pacific support and is located at 9 Battery Road, Level 12.",
+            "citation": "aurora_handbook.txt",
+            "origin": "Knowledge Base",
+            "score": 0.07571373134851456,
+            "url": ""
+          },
+          {
+            "text": "It can hold a lot, but not everything at once.",
+            "citation": "video.mp4 (01:55 \u2013 01:58)",
+            "origin": "Knowledge Base",
+            "score": 0.008985037915408611,
+            "url": ""
+          },
+          {
+            "text": "Safety Procedures If a robot behaves unexpectedly, follow these steps in order: 1. Press the red emergency-stop button on the robot's top panel. 2. Clear all personnel from a three-meter radius. 3. Report the incident to the safety officer within 15 minutes. 4. Do not restart the robot until IT has cleared the fault code.\n\nContact For HR questions email people@aurorarobotics.example. For IT support email helpdesk@aurorarobotics.example or call extension 4500.",
+            "citation": "aurora_handbook.txt",
+            "origin": "Knowledge Base",
+            "score": 0.0021308448631316423,
+            "url": ""
+          },
+          {
+            "text": "Aurora Robotics\nVisitor Check-In\n\nWiFi network: AuroraGuest\nWiFi password: AuroraGuest2024\n\nEmergency exit on Level 7",
+            "citation": "aurora_demo.mp4 (00:00)",
+            "origin": "Knowledge Base",
+            "score": 9.277583740185946e-05,
+            "url": ""
+          },
+          {
+            "text": "Welcome to the Aurora Robotics product demo.",
+            "citation": "aurora_brief.wav (00:00 \u2013 00:04)",
+            "origin": "Knowledge Base",
+            "score": 7.113761239452288e-05,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=HOW realtime=False modality=any | retrieve: 8 chunks, top=0.076",
+          "route: insufficient (Top match below relevance floor. keyword coverage 0.50) -> answer",
+          "finalize: 5 evidence | Knowledge Base | Low | refused"
+        ],
+        "latency_sec": 6.885
+      }
+    },
+    {
+      "id": "img-wifi",
+      "modality": "image",
+      "type": "factual",
+      "doc": "eval/sample_docs/aurora_sign.png",
+      "question": "What is the visitor WiFi password?",
+      "ground_truth": "AuroraGuest2024",
+      "gold_sources": [
+        "aurora_sign.png"
+      ],
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 5.899,
+      "result": {
+        "question": "What is the visitor WiFi password?",
+        "answer": "AuroraGuest2024",
+        "sources": [
+          "aurora_demo.mp4 (00:00)",
+          "video.mp4 (02:45 \u2013 02:51)",
+          "video.mp4 (00:20 \u2013 00:30)",
+          "sample-10-page-pdf-a4-size.pdf (Page 5)",
+          "video.mp4 (01:29 \u2013 01:36)",
+          "sample-10-page-pdf-a4-size.pdf (Page 1)",
+          "video.mp4 (02:45)"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "High",
+        "refused": false,
+        "rendered": "Answer: AuroraGuest2024\n\nSources:\n * aurora_demo.mp4 (00:00)\n * video.mp4 (02:45 \u2013 02:51)\n * video.mp4 (00:20 \u2013 00:30)\n * sample-10-page-pdf-a4-size.pdf (Page 5)\n * video.mp4 (01:29 \u2013 01:36)\n * sample-10-page-pdf-a4-size.pdf (Page 1)\n * video.mp4 (02:45)\n\nSource Type: Knowledge Base\nConfidence: High",
+        "decision": "sufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "WHAT",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "What is the visitor WiFi password?"
+        },
+        "context_citations": [
+          "aurora_demo.mp4 (00:00)",
+          "video.mp4 (02:45 \u2013 02:51)",
+          "video.mp4 (00:20 \u2013 00:30)",
+          "sample-10-page-pdf-a4-size.pdf (Page 5)",
+          "video.mp4 (01:29 \u2013 01:36)",
+          "sample-10-page-pdf-a4-size.pdf (Page 1)",
+          "video.mp4 (02:45)"
+        ],
+        "evidence": [
+          {
+            "text": "Aurora Robotics\nVisitor Check-In\n\nWiFi network: AuroraGuest\nWiFi password: AuroraGuest2024\n\nEmergency exit on Level 7",
+            "citation": "aurora_demo.mp4 (00:00)",
+            "origin": "Knowledge Base",
+            "score": 0.07603001594543457,
+            "url": ""
+          },
+          {
+            "text": "You can download it today in your terminal, VS Code, JetBrains, and the Cloud Desktop app.",
+            "citation": "video.mp4 (02:45 \u2013 02:51)",
+            "origin": "Knowledge Base",
+            "score": 0.0007196934311650693,
+            "url": ""
+          },
+          {
+            "text": "It's available in your terminal, Visual Studio Code, the Cloud Desktop app, on the web, and JetBrains IDs.",
+            "citation": "video.mp4 (00:20 \u2013 00:30)",
+            "origin": "Knowledge Base",
+            "score": 0.00047945810365490615,
+            "url": ""
+          },
+          {
+            "text": "Key Features\n\nInteger et justo velus. Ut in ipsum ac risus. Maecenas iaculis. Ut nec mauris vel. Tellus accumsan.\n\nKey Features\n\nInteger et justo velus. Ut in ipsum ac risus. Maecenas iaculis. Ut nec mauris vel. Tellus accumsan.",
+            "citation": "sample-10-page-pdf-a4-size.pdf (Page 5)",
+            "origin": "Knowledge Base",
+            "score": 7.826335786376148e-05,
+            "url": ""
+          },
+          {
+            "text": "Cloud Code can execute your build script, run your tests, install packages, and use the output to decide what to do next.",
+            "citation": "video.mp4 (01:29 \u2013 01:36)",
+            "origin": "Knowledge Base",
+            "score": 5.348551712813787e-05,
+            "url": ""
+          },
+          {
+            "text": "SmartHome Hub, Inc\n\nSmartHome Hub Product Launch Strategy\n\nPrepared By\n\nAlex Johnson\n\n+123-456-7890\n\nhttps://sample-files.com",
+            "citation": "sample-10-page-pdf-a4-size.pdf (Page 1)",
+            "origin": "Knowledge Base",
+            "score": 5.313909423421137e-05,
+            "url": ""
+          },
+          {
+            "text": "Builefor > acc",
+            "citation": "video.mp4 (02:45)",
+            "origin": "Knowledge Base",
+            "score": 3.7834441172890365e-05,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=WHAT realtime=False modality=any | retrieve: 8 chunks, top=0.076",
+          "route: sufficient (A passage contains the question's key words. keyword coverage 1.00) -> answer",
+          "finalize: 7 evidence | Knowledge Base | High"
+        ],
+        "latency_sec": 5.899
+      }
+    },
+    {
+      "id": "aud-allhands",
+      "modality": "audio",
+      "type": "factual",
+      "doc": "eval/sample_docs/aurora_brief.wav",
+      "question": "When is the quarterly all-hands meeting?",
+      "ground_truth": "March 3 at 10 a.m. in the main auditorium.",
+      "gold_sources": [
+        "aurora_brief.wav"
+      ],
+      "format_type": "WHEN",
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 6.102,
+      "result": {
+        "question": "When is the quarterly all-hands meeting?",
+        "answer": "March 3 at 10 am in the main auditorium.",
+        "sources": [
+          "aurora_brief.wav (00:09 \u2013 00:16)"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "High",
+        "refused": false,
+        "rendered": "Answer: March 3 at 10 am in the main auditorium.\n\nSources:\n * aurora_brief.wav (00:09 \u2013 00:16)\n\nSource Type: Knowledge Base\nConfidence: High",
+        "decision": "sufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "WHEN",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "When is the quarterly all-hands meeting?"
+        },
+        "context_citations": [
+          "aurora_brief.wav (00:09 \u2013 00:16)"
+        ],
+        "evidence": [
+          {
+            "text": "The quarterly all-hands meeting is scheduled for March 3 at 10 am in the main auditorium.",
+            "citation": "aurora_brief.wav (00:09 \u2013 00:16)",
+            "origin": "Knowledge Base",
+            "score": 0.9135136604309082,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=WHEN realtime=False modality=any | retrieve: 2 chunks, top=0.914 (6 unrelated dropped)",
+          "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+          "finalize: 1 evidence | Knowledge Base | High"
+        ],
+        "latency_sec": 6.102
+      }
+    },
+    {
+      "id": "vid-topic",
+      "modality": "video",
+      "type": "factual",
+      "doc": "eval/sample_docs/aurora_demo.mp4",
+      "question": "What product is demonstrated in the video?",
+      "ground_truth": "The SR-7 autonomous warehouse robot.",
+      "gold_sources": [
+        "aurora_demo.mp4"
+      ],
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 6.736,
+      "result": {
+        "question": "What product is demonstrated in the video?",
+        "answer": "The SR-7 Autonomous Warehouse Robot",
+        "sources": [
+          "aurora_handbook.txt",
+          "video.mp4 (00:20 \u2013 00:30)",
+          "aurora_demo.mp4 (00:04 \u2013 00:09)",
+          "aurora_demo.mp4 (00:00 \u2013 00:04)",
+          "video.mp4 (00:30 \u2013 00:33)",
+          "sample-10-page-pdf-a4-size.pdf (Page 1)",
+          "video.mp4 (01:17 \u2013 01:20)"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "Low",
+        "refused": false,
+        "rendered": "Answer: The SR-7 Autonomous Warehouse Robot\n\nSources:\n * aurora_handbook.txt\n * video.mp4 (00:20 \u2013 00:30)\n * aurora_demo.mp4 (00:04 \u2013 00:09)\n * aurora_demo.mp4 (00:00 \u2013 00:04)\n * video.mp4 (00:30 \u2013 00:33)\n * sample-10-page-pdf-a4-size.pdf (Page 1)\n * video.mp4 (01:17 \u2013 01:20)\n\nSource Type: Knowledge Base\nConfidence: Low",
+        "decision": "insufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "WHAT",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "What product is demonstrated in the video?"
+        },
+        "context_citations": [
+          "aurora_handbook.txt",
+          "video.mp4 (00:20 \u2013 00:30)",
+          "aurora_demo.mp4 (00:04 \u2013 00:09)",
+          "aurora_demo.mp4 (00:00 \u2013 00:04)",
+          "video.mp4 (00:30 \u2013 00:33)",
+          "sample-10-page-pdf-a4-size.pdf (Page 1)",
+          "video.mp4 (01:17 \u2013 01:20)"
+        ],
+        "evidence": [
+          {
+            "text": "Working Hours and Leave Standard working hours are 09:00 to 17:30, Monday through Friday. Full-time employees receive 27 days of paid annual leave per year, in addition to public holidays. Unused leave of up to 5 days may be carried over into the next year. Parental leave is 16 weeks at full pay for all parents regardless of gender.\n\nEquipment Policy Every engineer is issued a laptop and may expense an external monitor up to EUR 350. Hardware repairs are handled by the IT desk within two business days.\n\nThe SR-7 Warehouse Robot The flagship product is the SR-7 autonomous mobile robot. The SR-7 has a maximum payload of 85 kilograms and a top speed of 2.1 meters per second. Its lithium-iron-phosphate battery lasts 9 hours on a single charge and recharges to 80 percent in 45 minutes. The SR-7 navigates using a combination of LIDAR and six wide-angle cameras, and it costs EUR 24,500 per unit.",
+            "citation": "aurora_handbook.txt",
+            "origin": "Knowledge Base",
+            "score": 0.02901589870452881,
+            "url": ""
+          },
+          {
+            "text": "It's available in your terminal, Visual Studio Code, the Cloud Desktop app, on the web, and JetBrains IDs.",
+            "citation": "video.mp4 (00:20 \u2013 00:30)",
+            "origin": "Knowledge Base",
+            "score": 0.022253813222050667,
+            "url": ""
+          },
+          {
+            "text": "Today we are showing the SR7 Autonomous Warehouse Robot.",
+            "citation": "aurora_demo.mp4 (00:04 \u2013 00:09)",
+            "origin": "Knowledge Base",
+            "score": 0.00420409208163619,
+            "url": ""
+          },
+          {
+            "text": "Welcome to the Aurora Robotics product demo.",
+            "citation": "aurora_demo.mp4 (00:00 \u2013 00:04)",
+            "origin": "Knowledge Base",
+            "score": 0.002806268632411957,
+            "url": ""
+          },
+          {
+            "text": "But we'll be using it in the terminal for this video.",
+            "citation": "video.mp4 (00:30 \u2013 00:33)",
+            "origin": "Knowledge Base",
+            "score": 0.002687586471438408,
+            "url": ""
+          },
+          {
+            "text": "SmartHome Hub, Inc\n\nSmartHome Hub Product Launch Strategy\n\nPrepared By\n\nAlex Johnson\n\n+123-456-7890\n\nhttps://sample-files.com",
+            "citation": "sample-10-page-pdf-a4-size.pdf (Page 1)",
+            "origin": "Knowledge Base",
+            "score": 0.0009864277672022581,
+            "url": ""
+          },
+          {
+            "text": "So what does that actually look like?",
+            "citation": "video.mp4 (01:17 \u2013 01:20)",
+            "origin": "Knowledge Base",
+            "score": 0.0006999002653174102,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=WHAT realtime=False modality=any | retrieve: 9 chunks, top=0.029",
+          "route: insufficient (Top match below relevance floor. keyword coverage 0.33) -> answer",
+          "finalize: 7 evidence | Knowledge Base | Low"
+        ],
+        "latency_sec": 6.736
+      }
+    },
+    {
+      "id": "rw-prep",
+      "modality": "pdf",
+      "type": "factual",
+      "doc": "eval/sample_docs/sample-10-page-pdf-a4-size.pdf",
+      "question": "Who prepared the SmartHome Hub Product Launch Strategy?",
+      "ground_truth": "Alex Johnson.",
+      "gold_sources": [
+        "sample-10-page-pdf-a4-size.pdf"
+      ],
+      "format_type": "WHO",
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 3.084,
+      "result": {
+        "question": "Who prepared the SmartHome Hub Product Launch Strategy?",
+        "answer": "Alex Johnson",
+        "sources": [
+          "sample-10-page-pdf-a4-size.pdf (Page 1)"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "High",
+        "refused": false,
+        "rendered": "Answer: Alex Johnson\n\nSources:\n * sample-10-page-pdf-a4-size.pdf (Page 1)\n\nSource Type: Knowledge Base\nConfidence: High",
+        "decision": "sufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "WHO",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "Who prepared the SmartHome Hub Product Launch Strategy?"
+        },
+        "context_citations": [
+          "sample-10-page-pdf-a4-size.pdf (Page 1)"
+        ],
+        "evidence": [
+          {
+            "text": "SmartHome Hub, Inc\n\nSmartHome Hub Product Launch Strategy\n\nPrepared By\n\nAlex Johnson\n\n+123-456-7890\n\nhttps://sample-files.com",
+            "citation": "sample-10-page-pdf-a4-size.pdf (Page 1)",
+            "origin": "Knowledge Base",
+            "score": 0.9999011754989624,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=WHO realtime=False modality=any | retrieve: 1 chunks, top=1.000 (3 unrelated dropped)",
+          "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+          "finalize: 1 evidence | Knowledge Base | High"
+        ],
+        "latency_sec": 3.084
+      }
+    },
+    {
+      "id": "rw-phone",
+      "modality": "pdf",
+      "type": "factual",
+      "doc": "eval/sample_docs/sample-10-page-pdf-a4-size.pdf",
+      "question": "What is the contact phone number listed in the SmartHome Hub document?",
+      "ground_truth": "+123-456-7890",
+      "gold_sources": [
+        "sample-10-page-pdf-a4-size.pdf"
+      ],
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 4.347,
+      "result": {
+        "question": "What is the contact phone number listed in the SmartHome Hub document?",
+        "answer": "+123-456-7890",
+        "sources": [
+          "sample-10-page-pdf-a4-size.pdf (Page 1)"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "High",
+        "refused": false,
+        "rendered": "Answer: +123-456-7890\n\nSources:\n * sample-10-page-pdf-a4-size.pdf (Page 1)\n\nSource Type: Knowledge Base\nConfidence: High",
+        "decision": "sufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "WHAT",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "What is the contact phone number listed in the SmartHome Hub document?"
+        },
+        "context_citations": [
+          "sample-10-page-pdf-a4-size.pdf (Page 1)"
+        ],
+        "evidence": [
+          {
+            "text": "SmartHome Hub, Inc\n\nSmartHome Hub Product Launch Strategy\n\nPrepared By\n\nAlex Johnson\n\n+123-456-7890\n\nhttps://sample-files.com",
+            "citation": "sample-10-page-pdf-a4-size.pdf (Page 1)",
+            "origin": "Knowledge Base",
+            "score": 0.8086729645729065,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=WHAT realtime=False modality=any | retrieve: 1 chunks, top=0.809 (3 unrelated dropped)",
+          "route: sufficient (Strong, well-supported KB match. keyword coverage 0.33) -> answer",
+          "finalize: 1 evidence | Knowledge Base | High"
+        ],
+        "latency_sec": 4.347
+      }
+    },
+    {
+      "id": "rw-market",
+      "modality": "pdf",
+      "type": "factual",
+      "doc": "eval/sample_docs/sample-10-page-pdf-a4-size.pdf",
+      "question": "What is the market size for the SmartHome Hub product?",
+      "ground_truth": "$50 Billion",
+      "gold_sources": [
+        "sample-10-page-pdf-a4-size.pdf"
+      ],
+      "format_type": "WHAT",
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 3.394,
+      "result": {
+        "question": "What is the market size for the SmartHome Hub product?",
+        "answer": "Market Size for SmartHome Hub product is $50 Billion.",
+        "sources": [
+          "sample-10-page-pdf-a4-size.pdf (Page 9)",
+          "sample-10-page-pdf-a4-size.pdf (Page 1)"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "Low",
+        "refused": false,
+        "rendered": "Answer: Market Size for SmartHome Hub product is $50 Billion.\n\nSources:\n * sample-10-page-pdf-a4-size.pdf (Page 9)\n * sample-10-page-pdf-a4-size.pdf (Page 1)\n\nSource Type: Knowledge Base\nConfidence: Low",
+        "decision": "insufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "WHAT",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "What is the market size for the SmartHome Hub product?"
+        },
+        "context_citations": [
+          "sample-10-page-pdf-a4-size.pdf (Page 9)",
+          "sample-10-page-pdf-a4-size.pdf (Page 9)",
+          "sample-10-page-pdf-a4-size.pdf (Page 1)"
+        ],
+        "evidence": [
+          {
+            "text": "| Metric | Sales |\n| --- | --- |\n| Market Size | $50 Billion |\n| User Satisfaction | 85% |\n| Growth Rate | 10% |",
+            "citation": "sample-10-page-pdf-a4-size.pdf (Page 9)",
+            "origin": "Knowledge Base",
+            "score": 0.3025496006011963,
+            "url": ""
+          },
+          {
+            "text": "Metric: Market Size; Sales: $50 Billion",
+            "citation": "sample-10-page-pdf-a4-size.pdf (Page 9)",
+            "origin": "Knowledge Base",
+            "score": 0.21219108998775482,
+            "url": ""
+          },
+          {
+            "text": "SmartHome Hub, Inc\n\nSmartHome Hub Product Launch Strategy\n\nPrepared By\n\nAlex Johnson\n\n+123-456-7890\n\nhttps://sample-files.com",
+            "citation": "sample-10-page-pdf-a4-size.pdf (Page 1)",
+            "origin": "Knowledge Base",
+            "score": 0.021682333201169968,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=WHAT realtime=False modality=any | retrieve: 4 chunks, top=0.303",
+          "route: insufficient (Partial/low-confidence KB evidence; seeking corroboration. keyword coverage 0.60) -> answer",
+          "finalize: 3 evidence | Knowledge Base | Low"
+        ],
+        "latency_sec": 3.394
+      }
+    },
+    {
+      "id": "rw-sat",
+      "modality": "pdf",
+      "type": "factual",
+      "doc": "eval/sample_docs/sample-10-page-pdf-a4-size.pdf",
+      "question": "What is the user satisfaction rate?",
+      "ground_truth": "85%",
+      "gold_sources": [
+        "sample-10-page-pdf-a4-size.pdf"
+      ],
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 3.04,
+      "result": {
+        "question": "What is the user satisfaction rate?",
+        "answer": "85%",
+        "sources": [
+          "sample-10-page-pdf-a4-size.pdf (Page 9)"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "High",
+        "refused": false,
+        "rendered": "Answer: 85%\n\nSources:\n * sample-10-page-pdf-a4-size.pdf (Page 9)\n\nSource Type: Knowledge Base\nConfidence: High",
+        "decision": "sufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "WHAT",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "What is the user satisfaction rate?"
+        },
+        "context_citations": [
+          "sample-10-page-pdf-a4-size.pdf (Page 9)",
+          "sample-10-page-pdf-a4-size.pdf (Page 9)"
+        ],
+        "evidence": [
+          {
+            "text": "Metric: User Satisfaction; Sales: 85%",
+            "citation": "sample-10-page-pdf-a4-size.pdf (Page 9)",
+            "origin": "Knowledge Base",
+            "score": 0.7585761547088623,
+            "url": ""
+          },
+          {
+            "text": "| Metric | Sales |\n| --- | --- |\n| Market Size | $50 Billion |\n| User Satisfaction | 85% |\n| Growth Rate | 10% |",
+            "citation": "sample-10-page-pdf-a4-size.pdf (Page 9)",
+            "origin": "Knowledge Base",
+            "score": 0.3130559027194977,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=WHAT realtime=False modality=any | retrieve: 3 chunks, top=0.759 (1 unrelated dropped)",
+          "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+          "finalize: 2 evidence | Knowledge Base | High"
+        ],
+        "latency_sec": 3.04
+      }
+    },
+    {
+      "id": "rw-growth",
+      "modality": "pdf",
+      "type": "factual",
+      "doc": "eval/sample_docs/sample-10-page-pdf-a4-size.pdf",
+      "question": "What is the growth rate mentioned for the product?",
+      "ground_truth": "10%",
+      "gold_sources": [
+        "sample-10-page-pdf-a4-size.pdf"
+      ],
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 4.45,
+      "result": {
+        "question": "What is the growth rate mentioned for the product?",
+        "answer": "The growth rate mentioned for the product is 10%.",
+        "sources": [
+          "sample-10-page-pdf-a4-size.pdf (Page 9)",
+          "aurora_handbook.txt"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "Low",
+        "refused": false,
+        "rendered": "Answer: The growth rate mentioned for the product is 10%.\n\nSources:\n * sample-10-page-pdf-a4-size.pdf (Page 9)\n * aurora_handbook.txt\n\nSource Type: Knowledge Base\nConfidence: Low",
+        "decision": "insufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "WHAT",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "What is the growth rate mentioned for the product?"
+        },
+        "context_citations": [
+          "sample-10-page-pdf-a4-size.pdf (Page 9)",
+          "sample-10-page-pdf-a4-size.pdf (Page 9)",
+          "aurora_handbook.txt"
+        ],
+        "evidence": [
+          {
+            "text": "Item 3\n\nMetric\n\nSales\n\nMarket Size\n\n$50 Billion\n\nUser Satisfaction\n\n85%\n\nGrowth Rate\n\n10%",
+            "citation": "sample-10-page-pdf-a4-size.pdf (Page 9)",
+            "origin": "Knowledge Base",
+            "score": 0.08022043108940125,
+            "url": ""
+          },
+          {
+            "text": "Metric: Growth Rate; Sales: 10%",
+            "citation": "sample-10-page-pdf-a4-size.pdf (Page 9)",
+            "origin": "Knowledge Base",
+            "score": 0.04343225434422493,
+            "url": ""
+          },
+          {
+            "text": "Working Hours and Leave Standard working hours are 09:00 to 17:30, Monday through Friday. Full-time employees receive 27 days of paid annual leave per year, in addition to public holidays. Unused leave of up to 5 days may be carried over into the next year. Parental leave is 16 weeks at full pay for all parents regardless of gender.\n\nEquipment Policy Every engineer is issued a laptop and may expense an external monitor up to EUR 350. Hardware repairs are handled by the IT desk within two business days.\n\nThe SR-7 Warehouse Robot The flagship product is the SR-7 autonomous mobile robot. The SR-7 has a maximum payload of 85 kilograms and a top speed of 2.1 meters per second. Its lithium-iron-phosphate battery lasts 9 hours on a single charge and recharges to 80 percent in 45 minutes. The SR-7 navigates using a combination of LIDAR and six wide-angle cameras, and it costs EUR 24,500 per unit.",
+            "citation": "aurora_handbook.txt",
+            "origin": "Knowledge Base",
+            "score": 0.006221207324415445,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=WHAT realtime=False modality=any | retrieve: 4 chunks, top=0.080",
+          "route: insufficient (Top match below relevance floor. keyword coverage 0.67) -> answer",
+          "finalize: 3 evidence | Knowledge Base | Low"
+        ],
+        "latency_sec": 4.45
+      }
+    },
+    {
+      "id": "rw-oos",
+      "modality": "pdf",
+      "type": "out_of_scope",
+      "doc": "eval/sample_docs/sample-10-page-pdf-a4-size.pdf",
+      "question": "What is the annual salary of the SmartHome Hub CEO?",
+      "ground_truth": "Insufficient information available to answer confidently.",
+      "gold_sources": [],
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 3.29,
+      "result": {
+        "question": "What is the annual salary of the SmartHome Hub CEO?",
+        "answer": "Insufficient information available to answer confidently.",
+        "sources": [],
+        "source_type": "Knowledge Base",
+        "confidence": "Low",
+        "refused": true,
+        "rendered": "Answer: Insufficient information available to answer confidently.\n\nSource Type: Knowledge Base\nConfidence: Low",
+        "decision": "insufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "WHAT",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "What is the annual salary of the SmartHome Hub CEO?"
+        },
+        "context_citations": [
+          "sample-10-page-pdf-a4-size.pdf (Page 1)",
+          "aurora_handbook.txt"
+        ],
+        "evidence": [
+          {
+            "text": "SmartHome Hub, Inc\n\nSmartHome Hub Product Launch Strategy\n\nPrepared By\n\nAlex Johnson\n\n+123-456-7890\n\nhttps://sample-files.com",
+            "citation": "sample-10-page-pdf-a4-size.pdf (Page 1)",
+            "origin": "Knowledge Base",
+            "score": 0.013029132969677448,
+            "url": ""
+          },
+          {
+            "text": "Working Hours and Leave Standard working hours are 09:00 to 17:30, Monday through Friday. Full-time employees receive 27 days of paid annual leave per year, in addition to public holidays. Unused leave of up to 5 days may be carried over into the next year. Parental leave is 16 weeks at full pay for all parents regardless of gender.\n\nEquipment Policy Every engineer is issued a laptop and may expense an external monitor up to EUR 350. Hardware repairs are handled by the IT desk within two business days.\n\nThe SR-7 Warehouse Robot The flagship product is the SR-7 autonomous mobile robot. The SR-7 has a maximum payload of 85 kilograms and a top speed of 2.1 meters per second. Its lithium-iron-phosphate battery lasts 9 hours on a single charge and recharges to 80 percent in 45 minutes. The SR-7 navigates using a combination of LIDAR and six wide-angle cameras, and it costs EUR 24,500 per unit.",
+            "citation": "aurora_handbook.txt",
+            "origin": "Knowledge Base",
+            "score": 0.0009855631506070495,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=WHAT realtime=False modality=any | retrieve: 4 chunks, top=0.037",
+          "route: insufficient (Top match below relevance floor. keyword coverage 0.40) -> answer",
+          "finalize: 2 evidence | Knowledge Base | Low | refused"
+        ],
+        "latency_sec": 3.29
+      }
+    },
+    {
+      "id": "rw-video",
+      "modality": "video",
+      "type": "factual",
+      "doc": "eval/sample_docs/video.mp4",
+      "question": "What is Claude Code and where can you use it?",
+      "ground_truth": "Claude Code is an agentic coding tool that understands your codebase, edits files, and runs commands; it is available in the terminal, VS Code, the Claude Desktop app, the web, and JetBrains IDEs.",
+      "gold_sources": [
+        "video.mp4"
+      ],
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 1.746,
+      "result": {
+        "question": "What is Claude Code and where can you use it?",
+        "answer": "Claude Code is available in your terminal, Visual Studio Code, the Cloud Desktop app, on the web, and JetBrains IDs.",
+        "sources": [
+          "video.mp4 (01:45)",
+          "video.mp4 (01:22 \u2013 01:24)",
+          "video.mp4 (01:36 \u2013 01:39)",
+          "video.mp4 (00:20 \u2013 00:30)",
+          "video.mp4 (02:38 \u2013 02:45)",
+          "video.mp4 (02:45 \u2013 02:51)"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "Low",
+        "refused": false,
+        "rendered": "Answer: Claude Code is available in your terminal, Visual Studio Code, the Cloud Desktop app, on the web, and JetBrains IDs.\n\nSources:\n * video.mp4 (01:45)\n * video.mp4 (01:22 \u2013 01:24)\n * video.mp4 (01:36 \u2013 01:39)\n * video.mp4 (00:20 \u2013 00:30)\n * video.mp4 (02:38 \u2013 02:45)\n * video.mp4 (02:45 \u2013 02:51)\n\nSource Type: Knowledge Base\nConfidence: Low",
+        "decision": "insufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "WHAT",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "What is Claude Code and where can you use it?"
+        },
+        "context_citations": [
+          "video.mp4 (01:45)",
+          "video.mp4 (01:22 \u2013 01:24)",
+          "video.mp4 (01:36 \u2013 01:39)",
+          "video.mp4 (00:20 \u2013 00:30)",
+          "video.mp4 (02:38 \u2013 02:45)",
+          "video.mp4 (02:45 \u2013 02:51)"
+        ],
+        "evidence": [
+          {
+            "text": "Using Claude Code\nEffectively",
+            "citation": "video.mp4 (01:45)",
+            "origin": "Knowledge Base",
+            "score": 0.2776172459125519,
+            "url": ""
+          },
+          {
+            "text": "It can read and understand your code base.",
+            "citation": "video.mp4 (01:22 \u2013 01:24)",
+            "origin": "Knowledge Base",
+            "score": 0.253910094499588,
+            "url": ""
+          },
+          {
+            "text": "Cloud Code can search the web.",
+            "citation": "video.mp4 (01:36 \u2013 01:39)",
+            "origin": "Knowledge Base",
+            "score": 0.007247944362461567,
+            "url": ""
+          },
+          {
+            "text": "It's available in your terminal, Visual Studio Code, the Cloud Desktop app, on the web, and JetBrains IDs.",
+            "citation": "video.mp4 (00:20 \u2013 00:30)",
+            "origin": "Knowledge Base",
+            "score": 0.003429980482906103,
+            "url": ""
+          },
+          {
+            "text": "It reads your code base, edits your files, runs commands, and connects to external tools to help you ship faster.",
+            "citation": "video.mp4 (02:38 \u2013 02:45)",
+            "origin": "Knowledge Base",
+            "score": 0.00286155566573143,
+            "url": ""
+          },
+          {
+            "text": "You can download it today in your terminal, VS Code, JetBrains, and the Cloud Desktop app.",
+            "citation": "video.mp4 (02:45 \u2013 02:51)",
+            "origin": "Knowledge Base",
+            "score": 0.0015028092311695218,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=WHAT realtime=False modality=any | retrieve: 8 chunks, top=0.278",
+          "route: insufficient (Partial/low-confidence KB evidence; seeking corroboration. keyword coverage 0.67) -> answer",
+          "finalize: 6 evidence | Knowledge Base | Low"
+        ],
+        "latency_sec": 1.746
+      }
+    },
+    {
+      "id": "rw-poem",
+      "modality": "audio",
+      "type": "factual",
+      "doc": "eval/sample_docs/1 Comparison Of Vernacular And Refined Speech.mp3",
+      "question": "According to the recording, what lies open in the long fresh grass?",
+      "ground_truth": "Your hands lie open in the long-fresh grass.",
+      "gold_sources": [
+        "1 Comparison Of Vernacular And Refined Speech.mp3"
+      ],
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 1.468,
+      "result": {
+        "question": "According to the recording, what lies open in the long fresh grass?",
+        "answer": "Your hands lie open in the long-fresh grass.",
+        "sources": [
+          "1 Comparison Of Vernacular And Refined Speech.mp3 (00:00 \u2013 00:03)",
+          "1 Comparison Of Vernacular And Refined Speech.mp3 (00:08 \u2013 00:09)",
+          "1 Comparison Of Vernacular And Refined Speech.mp3 (00:06 \u2013 00:08)",
+          "1 Comparison Of Vernacular And Refined Speech.mp3 (00:13 \u2013 00:16)"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "High",
+        "refused": false,
+        "rendered": "Answer: Your hands lie open in the long-fresh grass.\n\nSources:\n * 1 Comparison Of Vernacular And Refined Speech.mp3 (00:00 \u2013 00:03)\n * 1 Comparison Of Vernacular And Refined Speech.mp3 (00:08 \u2013 00:09)\n * 1 Comparison Of Vernacular And Refined Speech.mp3 (00:06 \u2013 00:08)\n * 1 Comparison Of Vernacular And Refined Speech.mp3 (00:13 \u2013 00:16)\n\nSource Type: Knowledge Base\nConfidence: High",
+        "decision": "sufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "DEFAULT",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "According to the recording, what lies open in the long fresh grass?"
+        },
+        "context_citations": [
+          "1 Comparison Of Vernacular And Refined Speech.mp3 (00:00 \u2013 00:03)",
+          "1 Comparison Of Vernacular And Refined Speech.mp3 (00:08 \u2013 00:09)",
+          "1 Comparison Of Vernacular And Refined Speech.mp3 (00:06 \u2013 00:08)",
+          "1 Comparison Of Vernacular And Refined Speech.mp3 (00:13 \u2013 00:16)"
+        ],
+        "evidence": [
+          {
+            "text": "Your hands lie open in the long-fresh grass.",
+            "citation": "1 Comparison Of Vernacular And Refined Speech.mp3 (00:00 \u2013 00:03)",
+            "origin": "Knowledge Base",
+            "score": 0.9109024405479431,
+            "url": ""
+          },
+          {
+            "text": "The pasture gleams and glooms",
+            "citation": "1 Comparison Of Vernacular And Refined Speech.mp3 (00:08 \u2013 00:09)",
+            "origin": "Knowledge Base",
+            "score": 0.0005384555552154779,
+            "url": ""
+          },
+          {
+            "text": "Your eyes smile peace.",
+            "citation": "1 Comparison Of Vernacular And Refined Speech.mp3 (00:06 \u2013 00:08)",
+            "origin": "Knowledge Base",
+            "score": 3.7431564123835415e-05,
+            "url": ""
+          },
+          {
+            "text": "All round our nest far as the eye can pass.",
+            "citation": "1 Comparison Of Vernacular And Refined Speech.mp3 (00:13 \u2013 00:16)",
+            "origin": "Knowledge Base",
+            "score": 3.741136606549844e-05,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=DEFAULT realtime=False modality=audio | retrieve: 7 chunks, top=0.911 (1 unrelated dropped)",
+          "route: sufficient (Strong, well-supported KB match. keyword coverage 0.83) -> answer",
+          "finalize: 4 evidence | Knowledge Base | High"
+        ],
+        "latency_sec": 1.468
+      }
+    },
+    {
+      "id": "rw-poster",
+      "modality": "image",
+      "type": "factual",
+      "doc": "eval/sample_docs/img.jpeg",
+      "question": "What does the poster say a research title should look like?",
+      "ground_truth": "Short, clear, large font, 1-2 lines.",
+      "gold_sources": [
+        "img.jpeg"
+      ],
+      "expects_web": false,
+      "expected_source_type": "Knowledge Base",
+      "latency_sec": 5.786,
+      "result": {
+        "question": "What does the poster say a research title should look like?",
+        "answer": "ADEMIC RESEARCH\n\nTitle (short, clear, large font, 1-2 lines)",
+        "sources": [
+          "video.mp4 (01:17 \u2013 01:20)",
+          "img.jpeg"
+        ],
+        "source_type": "Knowledge Base",
+        "confidence": "High",
+        "refused": false,
+        "rendered": "Answer: ADEMIC RESEARCH\n\nTitle (short, clear, large font, 1-2 lines)\n\nSources:\n * video.mp4 (01:17 \u2013 01:20)\n * img.jpeg\n\nSource Type: Knowledge Base\nConfidence: High",
+        "decision": "sufficient",
+        "used_web": false,
+        "analysis": {
+          "intent": "information_retrieval",
+          "entities": [],
+          "question_class": "WHAT",
+          "expected_answer_type": "text",
+          "needs_realtime": false,
+          "expanded_query": "What does the poster say a research title should look like?"
+        },
+        "context_citations": [
+          "video.mp4 (01:17 \u2013 01:20)",
+          "img.jpeg"
+        ],
+        "evidence": [
+          {
+            "text": "So what does that actually look like?",
+            "citation": "video.mp4 (01:17 \u2013 01:20)",
+            "origin": "Knowledge Base",
+            "score": 0.5204401016235352,
+            "url": ""
+          },
+          {
+            "text": "ACADEMIC RESEARCH\n\nTITLE OF YOUR RESEARCH\n\n\u00ab Title (short, clear, large font, 1-2 lines)\n+ Full names of all authors (with degrees/affiliations)\n\n+ Institutional logos (discreet, top corners)\n\n+ Contact information (presenting author email and/or QR cod\n\nIntroduction\n\n+ 2-3 sentences on why the study matters.\n\n+ Bullet points only for major facts, e.g. burden, knowledge gap.\n\n+ One small visual {icon or simple infographic, optional, e.g\nworld map if global data).\n\nMethodology\n\n+ Study design (cohort, RCT, case-control, etc.)\n+ Setting (country, sites, dates)\n\n+ Population (sample size, eligibility, key demographics)\n\n+ Main variables (exposures, outcomes, confounders)\n\n+ Data sources/tools (surveys, lab, registry, etc.)\n\n+ Analysis plan (statistical methods, software)\n\n+ Diagram: flow chart or study timeline, as a compact visual.\n\nResults\n\n+ Table: Key participant characteristics (age, sex, region,\nbaseline features)",
+            "citation": "img.jpeg",
+            "origin": "Knowledge Base",
+            "score": 0.008990801870822906,
+            "url": ""
+          }
+        ],
+        "web_error": "",
+        "unsupported_numbers": [],
+        "trace": [
+          "analyze: class=WHAT realtime=False modality=any | retrieve: 2 chunks, top=0.520 (4 unrelated dropped)",
+          "route: sufficient (Strong, well-supported KB match. keyword coverage 0.40) -> answer",
+          "finalize: 2 evidence | Knowledge Base | High"
+        ],
+        "latency_sec": 5.786
+      }
+    }
+  ],
+  "aggregates": {
+    "answer_correctness": 0.8649,
+    "faithfulness": 0.95,
+    "source_recall": 0.95,
+    "source_precision": 0.831,
+    "context_precision": 0.6923,
+    "context_recall": 0.974,
+    "hit_at_k": 0.95,
+    "mrr": 0.8917,
+    "ndcg_at_k": 0.9101,
+    "refusal_accuracy": 1.0,
+    "format_compliance": 0.7778,
+    "routing_accuracy": 1.0,
+    "source_type_accuracy": 1.0,
+    "web_trigger_precision": NaN,
+    "web_trigger_recall": NaN,
+    "confidence_ece": 0.25
+  },
+  "per_modality": {
+    "text": 0.7854,
+    "image": 1.0,
+    "audio": 0.9167,
+    "video": 0.7105,
+    "pdf": 1.0
+  },
+  "per_row_scores": [
+    {
+      "id": "txt-who",
+      "modality": "text",
+      "type": "factual",
+      "scores": {
+        "answer_correctness": 0.625,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "source_recall": 1.0,
+        "source_precision": 1.0,
+        "format_compliance": 1.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "txt-when",
+      "modality": "text",
+      "type": "factual",
+      "scores": {
+        "answer_correctness": 1.0,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "source_recall": 1.0,
+        "source_precision": 1.0,
+        "format_compliance": 1.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "txt-where",
+      "modality": "text",
+      "type": "factual",
+      "scores": {
+        "answer_correctness": 1.0,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "source_recall": 1.0,
+        "source_precision": 1.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "txt-leave",
+      "modality": "text",
+      "type": "factual",
+      "scores": {
+        "answer_correctness": 0.1429,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "source_recall": 1.0,
+        "source_precision": 1.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "txt-payload",
+      "modality": "text",
+      "type": "factual",
+      "scores": {
+        "answer_correctness": 1.0,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "source_recall": 1.0,
+        "source_precision": 1.0,
+        "format_compliance": 1.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "txt-battery",
+      "modality": "text",
+      "type": "factual",
+      "scores": {
+        "answer_correctness": 1.0,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "source_recall": 1.0,
+        "source_precision": 1.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "txt-safety",
+      "modality": "text",
+      "type": "procedural",
+      "scores": {
+        "answer_correctness": 1.0,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "source_recall": 1.0,
+        "source_precision": 1.0,
+        "format_compliance": 0.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "txt-offices",
+      "modality": "text",
+      "type": "list",
+      "scores": {
+        "answer_correctness": 0.3,
+        "context_precision": 0.3333,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "source_recall": 1.0,
+        "source_precision": 0.3333,
+        "format_compliance": 0.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "txt-summary",
+      "modality": "text",
+      "type": "summary",
+      "scores": {
+        "answer_correctness": 0.5714,
+        "context_precision": 0.0,
+        "context_recall": 0.8571,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "source_recall": 1.0,
+        "source_precision": 1.0,
+        "format_compliance": 1.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "txt-oos-1",
+      "modality": "text",
+      "type": "out_of_scope",
+      "scores": {
+        "answer_correctness": 1.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "txt-oos-2",
+      "modality": "text",
+      "type": "out_of_scope",
+      "scores": {
+        "answer_correctness": 1.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "img-wifi",
+      "modality": "image",
+      "type": "factual",
+      "scores": {
+        "answer_correctness": 1.0,
+        "context_precision": 0.1429,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "hit_at_k": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_k": 0.0,
+        "source_recall": 0.0,
+        "source_precision": 0.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "aud-allhands",
+      "modality": "audio",
+      "type": "factual",
+      "scores": {
+        "answer_correctness": 0.8333,
+        "context_precision": 1.0,
+        "context_recall": 0.8333,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "source_recall": 1.0,
+        "source_precision": 1.0,
+        "format_compliance": 1.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "vid-topic",
+      "modality": "video",
+      "type": "factual",
+      "scores": {
+        "answer_correctness": 1.0,
+        "context_precision": 0.2857,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 0.3333,
+        "ndcg_at_k": 0.5706,
+        "source_recall": 1.0,
+        "source_precision": 0.2857,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "rw-prep",
+      "modality": "pdf",
+      "type": "factual",
+      "scores": {
+        "answer_correctness": 1.0,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "source_recall": 1.0,
+        "source_precision": 1.0,
+        "format_compliance": 1.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "rw-phone",
+      "modality": "pdf",
+      "type": "factual",
+      "scores": {
+        "answer_correctness": 1.0,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "source_recall": 1.0,
+        "source_precision": 1.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "rw-market",
+      "modality": "pdf",
+      "type": "factual",
+      "scores": {
+        "answer_correctness": 1.0,
+        "context_precision": 0.6667,
+        "context_recall": 1.0,
+        "faithfulness": 0.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "source_recall": 1.0,
+        "source_precision": 1.0,
+        "format_compliance": 1.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "rw-sat",
+      "modality": "pdf",
+      "type": "factual",
+      "scores": {
+        "answer_correctness": 1.0,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "source_recall": 1.0,
+        "source_precision": 1.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "rw-growth",
+      "modality": "pdf",
+      "type": "factual",
+      "scores": {
+        "answer_correctness": 1.0,
+        "context_precision": 0.6667,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "source_recall": 1.0,
+        "source_precision": 0.5,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "rw-oos",
+      "modality": "pdf",
+      "type": "out_of_scope",
+      "scores": {
+        "answer_correctness": 1.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "rw-video",
+      "modality": "video",
+      "type": "factual",
+      "scores": {
+        "answer_correctness": 0.4211,
+        "context_precision": 0.0,
+        "context_recall": 0.7895,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "source_recall": 1.0,
+        "source_precision": 1.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "rw-poem",
+      "modality": "audio",
+      "type": "factual",
+      "scores": {
+        "answer_correctness": 1.0,
+        "context_precision": 0.25,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "source_recall": 1.0,
+        "source_precision": 1.0,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    },
+    {
+      "id": "rw-poster",
+      "modality": "image",
+      "type": "factual",
+      "scores": {
+        "answer_correctness": 1.0,
+        "context_precision": 0.5,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 0.5,
+        "ndcg_at_k": 0.6309,
+        "source_recall": 1.0,
+        "source_precision": 0.5,
+        "routing_correct": 1.0,
+        "source_type_correct": 1.0
+      }
+    }
+  ]
+}

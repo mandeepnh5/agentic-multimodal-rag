@@ -1,0 +1,32 @@
+[project]
+name = "agentic-multimodal-rag"
+version = "0.1.0"
+description = "Agentic Multimodal RAG pipeline (LangGraph + Ollama + Chroma) — PDF/image/audio/video + web fallback."
+requires-python = ">=3.10,<3.13"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers --cov=src --cov=config --cov-report=term-missing --cov-report=html --cov-report=xml --cov-fail-under=90"
+markers = [
+    "unit: pure unit tests with mocked externals",
+    "functional: end-to-end with mocked LLM/STT/OCR/web",
+]
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore::PendingDeprecationWarning",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["src", "config"]
+omit = ["tests/*", "src/**/__init__.py"]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "if __name__ == .__main__.:",
+    "raise NotImplementedError",
+    "if TYPE_CHECKING:",
+    "@overload",
+]
+show_missing = true

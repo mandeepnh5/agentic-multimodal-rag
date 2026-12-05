@@ -1,0 +1,26 @@
+[server]
+# Only this PC can open the app. Streamlit's default also accepts connections
+# from other devices on the network, and the app has no login.
+address = "127.0.0.1"
+port = 8501
+maxUploadSize = 1000  # MB; videos can be large
+runOnSave = false
+
+[client]
+# Hide Streamlit's "Deploy" button: this app is meant to run locally.
+toolbarMode = "minimal"
+
+[browser]
+# Don't send usage statistics to Streamlit.
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[theme]
+base = "light"
+primaryColor = "#2a78d6"
+backgroundColor = "#fcfcfb"
+secondaryBackgroundColor = "#f3f2ef"
+textColor = "#1f1f1d"
+borderColor = "#e4e3df"
+baseRadius = "0.6rem"
+showSidebarBorder = true

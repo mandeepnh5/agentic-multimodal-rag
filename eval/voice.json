@@ -1,0 +1,959 @@
+{
+  "summary": {
+    "n_commands": 30,
+    "model": {
+      "action": 0.967,
+      "file": 0.967,
+      "all": 0.967,
+      "follow_up": 1.0
+    },
+    "rules_only": {
+      "action": 1.0,
+      "file": 1.0,
+      "all": 0.867
+    },
+    "median_decision_sec": 0.47
+  },
+  "results": [
+    {
+      "command": "What is the SR-7's maximum payload?",
+      "expect": "answer",
+      "file": null,
+      "model": {
+        "action": "answer",
+        "file": null,
+        "question": "What is the SR-7's maximum payload?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "answer",
+        "file": null,
+        "question": "What is the SR-7's maximum payload?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Who founded Aurora Robotics?",
+      "expect": "answer",
+      "file": null,
+      "model": {
+        "action": "answer",
+        "file": null,
+        "question": "Who founded Aurora Robotics?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "answer",
+        "file": null,
+        "question": "Who founded Aurora Robotics?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "What's the visitor WiFi password?",
+      "expect": "answer",
+      "file": null,
+      "model": {
+        "action": "answer",
+        "file": null,
+        "question": "What's the visitor WiFi password?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "answer",
+        "file": null,
+        "question": "What's the visitor WiFi password?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "How much does the robot cost?",
+      "expect": "answer",
+      "file": null,
+      "model": {
+        "action": "answer",
+        "file": null,
+        "question": "How much does the robot cost?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "answer",
+        "file": null,
+        "question": "How much does the robot cost?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Um, when is the all-hands meeting?",
+      "expect": "answer",
+      "file": null,
+      "model": {
+        "action": "answer",
+        "file": null,
+        "question": "when is the all-hands meeting?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "answer",
+        "file": null,
+        "question": "when is the all-hands meeting?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "What is the latest version of Python?",
+      "expect": "answer",
+      "file": null,
+      "model": {
+        "action": "answer",
+        "file": null,
+        "question": "What is the latest version of Python?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "answer",
+        "file": null,
+        "question": "What is the latest version of Python?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Who wrote Hamlet?",
+      "expect": "answer",
+      "file": null,
+      "model": {
+        "action": "answer",
+        "file": null,
+        "question": "Who wrote Hamlet?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "answer",
+        "file": null,
+        "question": "Who wrote Hamlet?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Is the office open on Saturdays?",
+      "expect": "answer",
+      "file": null,
+      "model": {
+        "action": "answer",
+        "file": null,
+        "question": "Is the office open on Saturdays?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "answer",
+        "file": null,
+        "question": "Is the office open on Saturdays?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "What does the poster say about titles?",
+      "expect": "answer",
+      "file": null,
+      "model": {
+        "action": "answer",
+        "file": null,
+        "question": "What does the poster say about titles?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "answer",
+        "file": null,
+        "question": "What does the poster say about titles?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Hmm, what's the growth rate in the PDF?",
+      "expect": "answer",
+      "file": null,
+      "model": {
+        "action": "answer",
+        "file": null,
+        "question": "what's the growth rate in the PDF?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "answer",
+        "file": null,
+        "question": "what's the growth rate in the PDF?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Play the part about the all-hands meeting.",
+      "expect": "play",
+      "file": null,
+      "model": {
+        "action": "play",
+        "file": null,
+        "question": "Play the part about the all-hands meeting.",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "play",
+        "file": null,
+        "question": "Play the part about the all-hands meeting.",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Can you play where they mention the robot?",
+      "expect": "play",
+      "file": null,
+      "model": {
+        "action": "play",
+        "file": null,
+        "question": "Can you play where they mention the robot?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "play",
+        "file": null,
+        "question": "Can you play where they mention the robot?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Let me hear the bit about project updates.",
+      "expect": "play",
+      "file": null,
+      "model": {
+        "action": "play",
+        "file": null,
+        "question": "Let me hear the bit about project updates.",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "play",
+        "file": null,
+        "question": "Let me hear the bit about project updates.",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Replay what the poem says about the grass.",
+      "expect": "play",
+      "file": null,
+      "model": {
+        "action": "play",
+        "file": null,
+        "question": "Replay what the poem says about the grass.",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "play",
+        "file": null,
+        "question": "Replay what the poem says about the grass.",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Play the demo video.",
+      "expect": "play",
+      "file": "aurora_demo.mp4",
+      "model": {
+        "action": "play",
+        "file": "aurora_demo.mp4",
+        "question": "Play the demo video.",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "play",
+        "file": "aurora_demo.mp4",
+        "question": "Play the demo video.",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Summarize the handbook.",
+      "expect": "summarize",
+      "file": "aurora_handbook.txt",
+      "model": {
+        "action": "summarize",
+        "file": "aurora_handbook.txt",
+        "question": "Summarize the handbook.",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "summarize",
+        "file": "aurora_handbook.txt",
+        "question": "Summarize the handbook.",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Give me a summary of the demo video.",
+      "expect": "summarize",
+      "file": "aurora_demo.mp4",
+      "model": {
+        "action": "summarize",
+        "file": "aurora_demo.mp4",
+        "question": "Give me a summary of the demo video.",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "summarize",
+        "file": "aurora_demo.mp4",
+        "question": "Give me a summary of the demo video.",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Sum up the PDF.",
+      "expect": "summarize",
+      "file": "sample-10-page-pdf-a4-size.pdf",
+      "model": {
+        "action": "summarize",
+        "file": "sample-10-page-pdf-a4-size.pdf",
+        "question": "Sum up the PDF.",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "summarize",
+        "file": "sample-10-page-pdf-a4-size.pdf",
+        "question": "Sum up the PDF.",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "What is the brief about overall?",
+      "expect": "summarize",
+      "file": "aurora_brief.wav",
+      "model": {
+        "action": "answer",
+        "file": null,
+        "question": "What is the brief about overall?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": false,
+        "file": false,
+        "follow_up": true,
+        "all": false
+      },
+      "rules": {
+        "action": "summarize",
+        "file": "aurora_brief.wav",
+        "question": "What is the brief about overall?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Summarize the recording.",
+      "expect": "summarize",
+      "file": null,
+      "model": {
+        "action": "summarize",
+        "file": null,
+        "question": "Summarize the recording.",
+        "decided_by": "model",
+        "candidates": [
+          "1 Comparison Of Vernacular And Refined Speech.mp3",
+          "aurora_brief.wav",
+          "aurora_demo.mp4",
+          "video.mp4"
+        ]
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "summarize",
+        "file": null,
+        "question": "Summarize the recording.",
+        "decided_by": "rules",
+        "candidates": [
+          "1 Comparison Of Vernacular And Refined Speech.mp3",
+          "aurora_brief.wav",
+          "aurora_demo.mp4",
+          "video.mp4"
+        ]
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Delete the sign image.",
+      "expect": "delete",
+      "file": "aurora_sign.png",
+      "model": {
+        "action": "delete",
+        "file": "aurora_sign.png",
+        "question": "Delete the sign image.",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "delete",
+        "file": "aurora_sign.png",
+        "question": "Delete the sign image.",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Remove the handbook.",
+      "expect": "delete",
+      "file": "aurora_handbook.txt",
+      "model": {
+        "action": "delete",
+        "file": "aurora_handbook.txt",
+        "question": "Remove the handbook.",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "delete",
+        "file": "aurora_handbook.txt",
+        "question": "Remove the handbook.",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Get rid of the poster.",
+      "expect": "delete",
+      "file": null,
+      "model": {
+        "action": "delete",
+        "file": null,
+        "question": "Get rid of the poster.",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "delete",
+        "file": null,
+        "question": "Get rid of the poster.",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Delete the demo.",
+      "expect": "delete",
+      "file": "aurora_demo.mp4",
+      "model": {
+        "action": "delete",
+        "file": "aurora_demo.mp4",
+        "question": "Delete the demo.",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "delete",
+        "file": "aurora_demo.mp4",
+        "question": "Delete the demo.",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "What files do I have?",
+      "expect": "list",
+      "file": null,
+      "model": {
+        "action": "list",
+        "file": null,
+        "question": "What files do I have?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "list",
+        "file": null,
+        "question": "What files do I have?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "Which recordings have I added?",
+      "expect": "list",
+      "file": null,
+      "model": {
+        "action": "list",
+        "file": null,
+        "question": "Which recordings have I added?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "list",
+        "file": null,
+        "question": "Which recordings have I added?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      }
+    },
+    {
+      "command": "And how long does its battery last?",
+      "expect": "answer",
+      "file": null,
+      "model": {
+        "action": "answer",
+        "file": null,
+        "question": "And how long does the SR-7's battery last?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "answer",
+        "file": null,
+        "question": "And how long does its battery last?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": false,
+        "all": false
+      }
+    },
+    {
+      "command": "And where is it?",
+      "expect": "answer",
+      "file": null,
+      "model": {
+        "action": "answer",
+        "file": null,
+        "question": "What is the location of the all-hands meeting?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "answer",
+        "file": null,
+        "question": "And where is it?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": false,
+        "all": false
+      }
+    },
+    {
+      "command": "Who prepared it?",
+      "expect": "answer",
+      "file": null,
+      "model": {
+        "action": "answer",
+        "file": null,
+        "question": "Who prepared the SmartHome Hub launch strategy?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "answer",
+        "file": null,
+        "question": "Who prepared it?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": false,
+        "all": false
+      }
+    },
+    {
+      "command": "What about its top speed?",
+      "expect": "answer",
+      "file": null,
+      "model": {
+        "action": "answer",
+        "file": null,
+        "question": "What is the top speed of the SR-7?",
+        "decided_by": "model",
+        "candidates": []
+      },
+      "model_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": true,
+        "all": true
+      },
+      "rules": {
+        "action": "answer",
+        "file": null,
+        "question": "What about its top speed?",
+        "decided_by": "rules",
+        "candidates": []
+      },
+      "rules_ok": {
+        "action": true,
+        "file": true,
+        "follow_up": false,
+        "all": false
+      }
+    }
+  ]
+}

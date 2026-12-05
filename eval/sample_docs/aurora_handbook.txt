@@ -1,0 +1,44 @@
+Aurora Robotics — Employee Handbook
+
+About Aurora Robotics
+Aurora Robotics was founded on June 9, 2019 by Dr. Priya Nair and Thomas Eklund.
+The company designs autonomous warehouse robots and is headquartered at
+142 Quayside Road, 7th Floor, Rotterdam, 3011 XW, Netherlands. As of 2024 the
+company employs 318 people across three offices.
+
+Mission
+Our mission is to make warehouse logistics safer and more efficient through
+collaborative robotics that work alongside human teams rather than replacing them.
+
+Office Locations
+The Rotterdam office is the global headquarters and houses engineering and
+operations. The Austin office focuses on sales for the Americas. The Singapore
+office covers Asia-Pacific support and is located at 9 Battery Road, Level 12.
+
+Working Hours and Leave
+Standard working hours are 09:00 to 17:30, Monday through Friday. Full-time
+employees receive 27 days of paid annual leave per year, in addition to public
+holidays. Unused leave of up to 5 days may be carried over into the next year.
+Parental leave is 16 weeks at full pay for all parents regardless of gender.
+
+Equipment Policy
+Every engineer is issued a laptop and may expense an external monitor up to
+EUR 350. Hardware repairs are handled by the IT desk within two business days.
+
+The SR-7 Warehouse Robot
+The flagship product is the SR-7 autonomous mobile robot. The SR-7 has a
+maximum payload of 85 kilograms and a top speed of 2.1 meters per second. Its
+lithium-iron-phosphate battery lasts 9 hours on a single charge and recharges
+to 80 percent in 45 minutes. The SR-7 navigates using a combination of LIDAR
+and six wide-angle cameras, and it costs EUR 24,500 per unit.
+
+Safety Procedures
+If a robot behaves unexpectedly, follow these steps in order:
+1. Press the red emergency-stop button on the robot's top panel.
+2. Clear all personnel from a three-meter radius.
+3. Report the incident to the safety officer within 15 minutes.
+4. Do not restart the robot until IT has cleared the fault code.
+
+Contact
+For HR questions email people@aurorarobotics.example. For IT support email
+helpdesk@aurorarobotics.example or call extension 4500.

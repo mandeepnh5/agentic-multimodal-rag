@@ -1,0 +1,113 @@
+{
+  "results": [
+    {
+      "model": "nomic-embed-text",
+      "bm25_w": 0.3,
+      "rerank": false,
+      "hit@k": 1.0,
+      "mrr": 0.975,
+      "ndcg": 0.974,
+      "latency_ms": 51.0
+    },
+    {
+      "model": "mxbai-embed-large",
+      "bm25_w": 0.3,
+      "rerank": false,
+      "hit@k": 1.0,
+      "mrr": 0.917,
+      "ndcg": 0.934,
+      "latency_ms": 45.9
+    },
+    {
+      "model": "mxbai-embed-large",
+      "bm25_w": 0.7,
+      "rerank": true,
+      "hit@k": 1.0,
+      "mrr": 0.917,
+      "ndcg": 0.927,
+      "latency_ms": 2763.5
+    },
+    {
+      "model": "nomic-embed-text",
+      "bm25_w": 0.3,
+      "rerank": true,
+      "hit@k": 1.0,
+      "mrr": 0.917,
+      "ndcg": 0.924,
+      "latency_ms": 6221.1
+    },
+    {
+      "model": "nomic-embed-text",
+      "bm25_w": 0.7,
+      "rerank": true,
+      "hit@k": 1.0,
+      "mrr": 0.917,
+      "ndcg": 0.923,
+      "latency_ms": 2791.5
+    },
+    {
+      "model": "nomic-embed-text",
+      "bm25_w": 0.5,
+      "rerank": false,
+      "hit@k": 1.0,
+      "mrr": 0.9,
+      "ndcg": 0.92,
+      "latency_ms": 53.6
+    },
+    {
+      "model": "mxbai-embed-large",
+      "bm25_w": 0.5,
+      "rerank": false,
+      "hit@k": 1.0,
+      "mrr": 0.892,
+      "ndcg": 0.92,
+      "latency_ms": 46.7
+    },
+    {
+      "model": "nomic-embed-text",
+      "bm25_w": 0.5,
+      "rerank": true,
+      "hit@k": 1.0,
+      "mrr": 0.917,
+      "ndcg": 0.918,
+      "latency_ms": 4444.8
+    },
+    {
+      "model": "mxbai-embed-large",
+      "bm25_w": 0.3,
+      "rerank": true,
+      "hit@k": 1.0,
+      "mrr": 0.908,
+      "ndcg": 0.918,
+      "latency_ms": 2678.6
+    },
+    {
+      "model": "mxbai-embed-large",
+      "bm25_w": 0.5,
+      "rerank": true,
+      "hit@k": 1.0,
+      "mrr": 0.908,
+      "ndcg": 0.914,
+      "latency_ms": 2685.8
+    },
+    {
+      "model": "nomic-embed-text",
+      "bm25_w": 0.7,
+      "rerank": false,
+      "hit@k": 1.0,
+      "mrr": 0.883,
+      "ndcg": 0.907,
+      "latency_ms": 51.8
+    },
+    {
+      "model": "mxbai-embed-large",
+      "bm25_w": 0.7,
+      "rerank": false,
+      "hit@k": 1.0,
+      "mrr": 0.875,
+      "ndcg": 0.898,
+      "latency_ms": 50.1
+    }
+  ],
+  "skipped": []
+}

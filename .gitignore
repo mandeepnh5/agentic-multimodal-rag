@@ -1,0 +1,33 @@
+# Regenerable vector store + caches
+chroma_db/
+.voices/
+.web_cache/
+uploads/
+*.tmp
+
+# Eval scratch outputs (baseline.json is kept on purpose)
+eval/last_run.json
+eval/smoke.json
+eval/realworld.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Models / data caches
+.cache/
+*.bin
+
+# Secrets
+.env
+
+# OS
+Thumbs.db
+Desktop.ini

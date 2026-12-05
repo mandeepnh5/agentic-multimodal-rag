@@ -1,0 +1,48 @@
+# ── Agentic Multimodal RAG — dependencies ───────────────────────────────────
+# Pinned to ranges that are known to co-install on Python 3.10–3.12 on Windows.
+
+# Agentic orchestration (LangGraph StateGraph + conditional edges)
+langgraph>=0.2,<1
+
+# Retrieval / vector store
+chromadb>=0.5,<2
+# Lexical BM25 uses SQLite FTS5 (stdlib) — no third-party BM25 dependency.
+langchain-ollama>=0.2,<1          # OllamaEmbeddings + ChatOllama (generation)
+langchain-core>=0.3,<1
+langchain-chroma>=0.2.6,<1      # collection_configuration needs 0.2.5+
+
+# Reranker (optional, lazy-loaded; pulls torch + sentence-transformers)
+sentence-transformers>=4.0,<6
+
+# ── Multimodal ingestion ────────────────────────────────────────────────────
+# PDF: layout-aware element typing + table structure
+unstructured[pdf]>=0.16,<0.17
+pymupdf>=1.24,<2                  # 2.2 finds no tables in our sample PDF; 1.24–1.28 tested
+nltk>=3.8                          # unstructured tokenizer/POS data
+
+# Images / scanned PDFs: OCR
+pytesseract>=0.3.10               # requires system `tesseract` (winget: UB-Mannheim.TesseractOCR)
+pillow>=10.0
+
+# Audio / video: speech-to-text
+faster-whisper>=1.0               # CTranslate2 backend, no torch needed for STT
+av>=11,<18                        # PyAV 19 breaks faster-whisper 1.2 (`metadata_errors` removed); 15–17 tested
+# video frame extraction uses the system `ffmpeg` binary (winget: Gyan.FFmpeg)
+
+# ── Web fallback ────────────────────────────────────────────────────────────
+tavily-python>=0.5
+
+# ── UI ──────────────────────────────────────────────────────────────────────
+streamlit>=1.65,<2                 # horizontal containers, button width
+
+# ── Evaluation harness ──────────────────────────────────────────────────────
+numpy>=1.26
+psutil>=5.9                        # peak-memory metric
+matplotlib>=3.8                    # README charts (eval/make_charts.py)
+# ragas is optional (LLM-judge metrics); install separately if desired:
+#   pip install ragas
+
+# ── Tests ───────────────────────────────────────────────────────────────────
+pytest>=8.0
+pytest-cov>=5.0
+pytest-mock>=3.14

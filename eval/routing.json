@@ -1,0 +1,629 @@
+{
+  "n_questions": 38,
+  "summary": {
+    "reranker_on": {
+      "answerable": 0.889,
+      "related": 0.9,
+      "unrelated": 1.0
+    },
+    "reranker_off": {
+      "answerable": 1.0,
+      "related": 0.1,
+      "unrelated": 0.7
+    }
+  },
+  "results": {
+    "reranker_on": [
+      {
+        "kind": "answerable",
+        "question": "How many people work at Aurora Robotics?",
+        "top": 0.9915,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "What is the top speed of the SR-7?",
+        "top": 0.9989,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "How much does one SR-7 cost?",
+        "top": 0.9818,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.75) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "How long is parental leave?",
+        "top": 0.9357,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.67) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "What are the standard working hours?",
+        "top": 0.9891,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "How many unused leave days can be carried over?",
+        "top": 0.994,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "What is the spending limit for an external monitor?",
+        "top": 0.4804,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.50) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "Which extension do I call for IT support?",
+        "top": 0.2842,
+        "route": "route: sufficient (A passage contains the question's key words. keyword coverage 1.00) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "Which email address should I use for HR questions?",
+        "top": 0.8648,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.60) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "What sensors does the SR-7 use to navigate?",
+        "top": 0.9881,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.60) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "Which office handles Asia-Pacific support?",
+        "top": 0.9744,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.80) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "How fast does the IT desk repair hardware?",
+        "top": 0.9053,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.75) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "What is the guest WiFi network called?",
+        "top": 0.0196,
+        "route": "route: sufficient (A passage contains the question's key words. keyword coverage 1.00) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "Which level is the emergency exit on?",
+        "top": 0.8162,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "Where will the all-hands meeting be held?",
+        "top": 0.7797,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.67) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "What should people bring to the all-hands meeting?",
+        "top": 0.0103,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.50) -> web",
+        "uses_files": false,
+        "correct": false
+      },
+      {
+        "kind": "answerable",
+        "question": "Which company wrote the SmartHome Hub launch strategy?",
+        "top": 0.9576,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.67) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "What website is printed on the launch strategy?",
+        "top": 0.0072,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.50) -> web",
+        "uses_files": false,
+        "correct": false
+      },
+      {
+        "kind": "related",
+        "question": "How much does the SR-7 robot weigh?",
+        "top": 0.9957,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.75) -> answer",
+        "uses_files": true,
+        "correct": false
+      },
+      {
+        "kind": "related",
+        "question": "How long is the SR-7 warranty?",
+        "top": 0.3293,
+        "route": "route: insufficient (Partial/low-confidence KB evidence; seeking corroboration. keyword coverage 0.50) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "related",
+        "question": "How many SR-7 robots have been sold?",
+        "top": 0.0924,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.75) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "related",
+        "question": "Who is the chief financial officer of Aurora Robotics?",
+        "top": 0.1044,
+        "route": "route: insufficient (Partial/low-confidence KB evidence; seeking corroboration. keyword coverage 0.60) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "related",
+        "question": "What was Aurora Robotics' revenue last year?",
+        "top": 0.0161,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.40) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "related",
+        "question": "How many sick days do employees get?",
+        "top": 0.0411,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.67) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "related",
+        "question": "What is the office dress code?",
+        "top": 0.0007,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.33) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "related",
+        "question": "How much does the SmartHome Hub cost?",
+        "top": 0.0689,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.67) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "related",
+        "question": "Which colours does the SmartHome Hub come in?",
+        "top": 0.0216,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.50) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "related",
+        "question": "Does Aurora Robotics have an office in Tokyo?",
+        "top": 0.0869,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.75) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "unrelated",
+        "question": "What is the capital of Australia?",
+        "top": 0.0031,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.00) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "unrelated",
+        "question": "Who wrote Hamlet?",
+        "top": 0.0001,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.00) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "unrelated",
+        "question": "What is the boiling point of ethanol?",
+        "top": 0.0023,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.00) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "unrelated",
+        "question": "Which mountain is the tallest in Africa?",
+        "top": 0.0004,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.00) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "unrelated",
+        "question": "How do I bake sourdough bread?",
+        "top": 0.0001,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.00) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "unrelated",
+        "question": "Who won the 2010 football World Cup?",
+        "top": 0.0007,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.20) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "unrelated",
+        "question": "How does photosynthesis work?",
+        "top": 0.117,
+        "route": "route: insufficient (Partial/low-confidence KB evidence; seeking corroboration. keyword coverage 0.50) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "unrelated",
+        "question": "What is the population of Japan?",
+        "top": 0.0179,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.50) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "unrelated",
+        "question": "How many strings does a violin have?",
+        "top": 0.0026,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.00) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "unrelated",
+        "question": "What causes a solar eclipse?",
+        "top": 0.0001,
+        "route": "route: insufficient (Top match below relevance floor. keyword coverage 0.00) -> web",
+        "uses_files": false,
+        "correct": true
+      }
+    ],
+    "reranker_off": [
+      {
+        "kind": "answerable",
+        "question": "How many people work at Aurora Robotics?",
+        "top": 0.8133,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "What is the top speed of the SR-7?",
+        "top": 0.6188,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "How much does one SR-7 cost?",
+        "top": 0.6337,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.75) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "How long is parental leave?",
+        "top": 0.6879,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.67) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "What are the standard working hours?",
+        "top": 0.7586,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "How many unused leave days can be carried over?",
+        "top": 0.6756,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "What is the spending limit for an external monitor?",
+        "top": 0.6006,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.50) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "Which extension do I call for IT support?",
+        "top": 0.6344,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "Which email address should I use for HR questions?",
+        "top": 0.5583,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.60) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "What sensors does the SR-7 use to navigate?",
+        "top": 0.6382,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.60) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "Which office handles Asia-Pacific support?",
+        "top": 0.5616,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.80) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "How fast does the IT desk repair hardware?",
+        "top": 0.5565,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.75) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "What is the guest WiFi network called?",
+        "top": 0.6656,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "Which level is the emergency exit on?",
+        "top": 0.6716,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 1.00) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "Where will the all-hands meeting be held?",
+        "top": 0.8341,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.67) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "What should people bring to the all-hands meeting?",
+        "top": 0.7365,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.50) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "Which company wrote the SmartHome Hub launch strategy?",
+        "top": 0.8256,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.67) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "answerable",
+        "question": "What website is printed on the launch strategy?",
+        "top": 0.6452,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.50) -> answer",
+        "uses_files": true,
+        "correct": true
+      },
+      {
+        "kind": "related",
+        "question": "How much does the SR-7 robot weigh?",
+        "top": 0.6655,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.75) -> answer",
+        "uses_files": true,
+        "correct": false
+      },
+      {
+        "kind": "related",
+        "question": "How long is the SR-7 warranty?",
+        "top": 0.6947,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.50) -> answer",
+        "uses_files": true,
+        "correct": false
+      },
+      {
+        "kind": "related",
+        "question": "How many SR-7 robots have been sold?",
+        "top": 0.7019,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.75) -> answer",
+        "uses_files": true,
+        "correct": false
+      },
+      {
+        "kind": "related",
+        "question": "Who is the chief financial officer of Aurora Robotics?",
+        "top": 0.718,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.60) -> answer",
+        "uses_files": true,
+        "correct": false
+      },
+      {
+        "kind": "related",
+        "question": "What was Aurora Robotics' revenue last year?",
+        "top": 0.7389,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.40) -> answer",
+        "uses_files": true,
+        "correct": false
+      },
+      {
+        "kind": "related",
+        "question": "How many sick days do employees get?",
+        "top": 0.6344,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.67) -> answer",
+        "uses_files": true,
+        "correct": false
+      },
+      {
+        "kind": "related",
+        "question": "What is the office dress code?",
+        "top": 0.5465,
+        "route": "route: insufficient (Partial/low-confidence KB evidence; seeking corroboration. keyword coverage 0.67) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "related",
+        "question": "How much does the SmartHome Hub cost?",
+        "top": 0.7168,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.67) -> answer",
+        "uses_files": true,
+        "correct": false
+      },
+      {
+        "kind": "related",
+        "question": "Which colours does the SmartHome Hub come in?",
+        "top": 0.6869,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.50) -> answer",
+        "uses_files": true,
+        "correct": false
+      },
+      {
+        "kind": "related",
+        "question": "Does Aurora Robotics have an office in Tokyo?",
+        "top": 0.799,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.75) -> answer",
+        "uses_files": true,
+        "correct": false
+      },
+      {
+        "kind": "unrelated",
+        "question": "What is the capital of Australia?",
+        "top": 0.5249,
+        "route": "route: insufficient (Partial/low-confidence KB evidence; seeking corroboration. keyword coverage 0.00) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "unrelated",
+        "question": "Who wrote Hamlet?",
+        "top": 0.496,
+        "route": "route: insufficient (Partial/low-confidence KB evidence; seeking corroboration. keyword coverage 0.00) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "unrelated",
+        "question": "What is the boiling point of ethanol?",
+        "top": 0.5262,
+        "route": "route: insufficient (Partial/low-confidence KB evidence; seeking corroboration. keyword coverage 0.33) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "unrelated",
+        "question": "Which mountain is the tallest in Africa?",
+        "top": 0.5217,
+        "route": "route: insufficient (Partial/low-confidence KB evidence; seeking corroboration. keyword coverage 0.00) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "unrelated",
+        "question": "How do I bake sourdough bread?",
+        "top": 0.4867,
+        "route": "route: insufficient (Partial/low-confidence KB evidence; seeking corroboration. keyword coverage 0.00) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "unrelated",
+        "question": "Who won the 2010 football World Cup?",
+        "top": 0.4912,
+        "route": "route: insufficient (Partial/low-confidence KB evidence; seeking corroboration. keyword coverage 0.20) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "unrelated",
+        "question": "How does photosynthesis work?",
+        "top": 0.5586,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.50) -> answer",
+        "uses_files": true,
+        "correct": false
+      },
+      {
+        "kind": "unrelated",
+        "question": "What is the population of Japan?",
+        "top": 0.5588,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.50) -> answer",
+        "uses_files": true,
+        "correct": false
+      },
+      {
+        "kind": "unrelated",
+        "question": "How many strings does a violin have?",
+        "top": 0.5229,
+        "route": "route: insufficient (Partial/low-confidence KB evidence; seeking corroboration. keyword coverage 0.00) -> web",
+        "uses_files": false,
+        "correct": true
+      },
+      {
+        "kind": "unrelated",
+        "question": "What causes a solar eclipse?",
+        "top": 0.5521,
+        "route": "route: sufficient (Strong, well-supported KB match. keyword coverage 0.00) -> answer",
+        "uses_files": true,
+        "correct": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+# Spoken-style commands for checking voice mode's action choice (eval/voice_eval.py).
+# files: the library the command is given; history: earlier (question, answer) pairs;
+# expect: the right action; file: the file it should pick (null if none);
+# mentions: words the rewritten question must contain (for follow-ups).
+# file is null when the command doesn't point to one file: the app then asks which.
+{"command": "What is the SR-7's maximum payload?", "expect": "answer", "file": null}
+{"command": "Who founded Aurora Robotics?", "expect": "answer", "file": null}
+{"command": "What's the visitor WiFi password?", "expect": "answer", "file": null}
+{"command": "How much does the robot cost?", "expect": "answer", "file": null}
+{"command": "Um, when is the all-hands meeting?", "expect": "answer", "file": null}
+{"command": "What is the latest version of Python?", "expect": "answer", "file": null}
+{"command": "Who wrote Hamlet?", "expect": "answer", "file": null}
+{"command": "Is the office open on Saturdays?", "expect": "answer", "file": null}
+{"command": "What does the poster say about titles?", "expect": "answer", "file": null}
+{"command": "Hmm, what's the growth rate in the PDF?", "expect": "answer", "file": null}
+{"command": "Play the part about the all-hands meeting.", "expect": "play", "file": null}
+{"command": "Can you play where they mention the robot?", "expect": "play", "file": null}
+{"command": "Let me hear the bit about project updates.", "expect": "play", "file": null}
+{"command": "Replay what the poem says about the grass.", "expect": "play", "file": null}
+{"command": "Play the demo video.", "expect": "play", "file": "aurora_demo.mp4"}
+{"command": "Summarize the handbook.", "expect": "summarize", "file": "aurora_handbook.txt"}
+{"command": "Give me a summary of the demo video.", "expect": "summarize", "file": "aurora_demo.mp4"}
+{"command": "Sum up the PDF.", "expect": "summarize", "file": "sample-10-page-pdf-a4-size.pdf"}
+{"command": "What is the brief about overall?", "expect": "summarize", "file": "aurora_brief.wav"}
+{"command": "Summarize the recording.", "expect": "summarize", "file": null}
+{"command": "Delete the sign image.", "expect": "delete", "file": "aurora_sign.png"}
+{"command": "Remove the handbook.", "expect": "delete", "file": "aurora_handbook.txt"}
+{"command": "Get rid of the poster.", "expect": "delete", "file": null}
+{"command": "Delete the demo.", "expect": "delete", "file": "aurora_demo.mp4"}
+{"command": "What files do I have?", "expect": "list", "file": null}
+{"command": "Which recordings have I added?", "expect": "list", "file": null}
+{"command": "And how long does its battery last?", "expect": "answer", "file": null, "history": [["What is the SR-7's maximum payload?", "The SR-7 has a maximum payload of 85 kilograms."]], "mentions": ["SR-7"]}
+{"command": "And where is it?", "expect": "answer", "file": null, "history": [["When is the all-hands meeting?", "The all-hands meeting is on March 3 at 10 am."]], "mentions": ["meeting"]}
+{"command": "Who prepared it?", "expect": "answer", "file": null, "history": [["What is the SmartHome Hub launch strategy about?", "It covers the product's market, competitors and launch timeline."]], "mentions": ["SmartHome"]}
+{"command": "What about its top speed?", "expect": "answer", "file": null, "history": [["How much does the SR-7 cost?", "The SR-7 costs EUR 24,500 per unit."]], "mentions": ["SR-7"]}

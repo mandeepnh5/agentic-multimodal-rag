@@ -1,0 +1,4 @@
+# Natural-sounding spoken replies in voice mode.
+# Without it, voice mode reads answers with the built-in Windows voice.
+#   pip install -r requirements-voice.txt
+piper-tts>=1.3,<2

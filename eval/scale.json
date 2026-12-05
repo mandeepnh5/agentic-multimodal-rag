@@ -1,0 +1,40 @@
+{
+  "results": [
+    {
+      "corpus": 1000,
+      "chunks_per_sec": 1133.0,
+      "lat_p50_ms": 40.4,
+      "lat_max_ms": 42.2,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "rss_mb": 160.1
+    },
+    {
+      "corpus": 10000,
+      "chunks_per_sec": 924.0,
+      "lat_p50_ms": 94.7,
+      "lat_max_ms": 112.7,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "rss_mb": 219.9
+    },
+    {
+      "corpus": 50000,
+      "chunks_per_sec": 724.0,
+      "lat_p50_ms": 150.1,
+      "lat_max_ms": 172.1,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "rss_mb": 412.0
+    },
+    {
+      "corpus": 100000,
+      "chunks_per_sec": 642.0,
+      "lat_p50_ms": 211.2,
+      "lat_max_ms": 228.9,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "rss_mb": 711.8
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# Questions for choosing and checking the score thresholds (see routing_eval.py).
+# None of these are in dataset.jsonl, so tuning on them doesn't leak into its scores.
+# kind: "answerable" = in the sample files; source = the file with the answer
+#       "related"    = about the same topic, but the answer isn't in the files
+#       "unrelated"  = nothing to do with the files
+{"kind": "answerable", "source": "aurora_handbook.txt", "question": "How many people work at Aurora Robotics?"}
+{"kind": "answerable", "source": "aurora_handbook.txt", "question": "What is the top speed of the SR-7?"}
+{"kind": "answerable", "source": "aurora_handbook.txt", "question": "How much does one SR-7 cost?"}
+{"kind": "answerable", "source": "aurora_handbook.txt", "question": "How long is parental leave?"}
+{"kind": "answerable", "source": "aurora_handbook.txt", "question": "What are the standard working hours?"}
+{"kind": "answerable", "source": "aurora_handbook.txt", "question": "How many unused leave days can be carried over?"}
+{"kind": "answerable", "source": "aurora_handbook.txt", "question": "What is the spending limit for an external monitor?"}
+{"kind": "answerable", "source": "aurora_handbook.txt", "question": "Which extension do I call for IT support?"}
+{"kind": "answerable", "source": "aurora_handbook.txt", "question": "Which email address should I use for HR questions?"}
+{"kind": "answerable", "source": "aurora_handbook.txt", "question": "What sensors does the SR-7 use to navigate?"}
+{"kind": "answerable", "source": "aurora_handbook.txt", "question": "Which office handles Asia-Pacific support?"}
+{"kind": "answerable", "source": "aurora_handbook.txt", "question": "How fast does the IT desk repair hardware?"}
+{"kind": "answerable", "source": "aurora_sign.png", "question": "What is the guest WiFi network called?"}
+{"kind": "answerable", "source": "aurora_sign.png", "question": "Which level is the emergency exit on?"}
+{"kind": "answerable", "source": "aurora_brief.wav", "question": "Where will the all-hands meeting be held?"}
+{"kind": "answerable", "source": "aurora_brief.wav", "question": "What should people bring to the all-hands meeting?"}
+{"kind": "answerable", "source": "sample-10-page-pdf-a4-size.pdf", "question": "Which company wrote the SmartHome Hub launch strategy?"}
+{"kind": "answerable", "source": "sample-10-page-pdf-a4-size.pdf", "question": "What website is printed on the launch strategy?"}
+{"kind": "related", "question": "How much does the SR-7 robot weigh?"}
+{"kind": "related", "question": "How long is the SR-7 warranty?"}
+{"kind": "related", "question": "How many SR-7 robots have been sold?"}
+{"kind": "related", "question": "Who is the chief financial officer of Aurora Robotics?"}
+{"kind": "related", "question": "What was Aurora Robotics' revenue last year?"}
+{"kind": "related", "question": "How many sick days do employees get?"}
+{"kind": "related", "question": "What is the office dress code?"}
+{"kind": "related", "question": "How much does the SmartHome Hub cost?"}
+{"kind": "related", "question": "Which colours does the SmartHome Hub come in?"}
+{"kind": "related", "question": "Does Aurora Robotics have an office in Tokyo?"}
+{"kind": "unrelated", "question": "What is the capital of Australia?"}
+{"kind": "unrelated", "question": "Who wrote Hamlet?"}
+{"kind": "unrelated", "question": "What is the boiling point of ethanol?"}
+{"kind": "unrelated", "question": "Which mountain is the tallest in Africa?"}
+{"kind": "unrelated", "question": "How do I bake sourdough bread?"}
+{"kind": "unrelated", "question": "Who won the 2010 football World Cup?"}
+{"kind": "unrelated", "question": "How does photosynthesis work?"}
+{"kind": "unrelated", "question": "What is the population of Japan?"}
+{"kind": "unrelated", "question": "How many strings does a violin have?"}
+{"kind": "unrelated", "question": "What causes a solar eclipse?"}
